@@ -57,6 +57,21 @@ def load_source(path, names):
     return soul, dict(zip(names, assets.actions))
 
 
+def load_native_skeleton(path):
+    from io_scene_ueformat.importer.import_context import UEFormatImport
+    from io_scene_ueformat.options import UEModelOptions
+
+    before = set(bpy.data.objects)
+    UEFormatImport(UEModelOptions(scale_factor=1., reorient_bones=False, import_sockets=False,
+                                  import_morph_targets=False)).import_file(path)
+    imported = set(bpy.data.objects) - before
+    soul, = (obj for obj in imported if obj.type == 'ARMATURE')
+    soul.hide_render = True
+    for obj in imported - {soul}:
+        bpy.data.objects.remove(obj, do_unlink=True)
+    return soul
+
+
 def load_cc0_control(path, body, cc0):
     with bpy.data.libraries.load(str(path), link=False) as (available, assets):
         assert 'Body' in available.objects
@@ -199,6 +214,8 @@ def main():
     parser.add_argument('--out', required=True, type=Path)
     parser.add_argument('--render', choices=('full', 'triage', 'none'), default='full')
     parser.add_argument('--case', action='append', default=[], help='Limit the run to named cases or native clips.')
+    parser.add_argument('--native-plan', type=Path, help='Replay the native sequence steps given in this plan.')
+    parser.add_argument('--native-skeleton', type=Path, help='Use this UEFormat source mesh skeleton for a native plan.')
     parser.add_argument('--resolution', type=int, nargs=2, metavar=('WIDTH', 'HEIGHT'), default=(512, 512))
     parser.add_argument('--samples', type=int, default=24, help='Number of EEVEE samples per rendered image.')
     parser.add_argument('--view', choices=VIEWS, action='append', default=[], help='Render these views for each case.')
@@ -235,6 +252,11 @@ def main():
     donor = ROOT / args.donor
     suite_path = ROOT / args.suite
     spec = json.loads(suite_path.read_text(encoding='utf-8'))
+    native_plan = json.loads(args.native_plan.read_bytes()) if args.native_plan else None
+    if native_plan is not None and (args.case or not native_plan['clips']):
+        parser.error('A native plan must contain clips and supplies its own case selection.')
+    if args.native_skeleton and native_plan is None:
+        parser.error('A native skeleton applies to a native plan.')
     donor_report = json.loads((donor.parent / 'sampling_report.json').read_text(encoding='utf-8'))
     assert donor_report['input_hashes']['suite'] == file_hash(suite_path)
     declared = [(case['id'], [sample['value'] for sample in case['samples']]) for case in spec['cases']]
@@ -280,7 +302,15 @@ def main():
     control = load_cc0_control(control_path, body, cc0)
     bpy.context.view_layer.update()
     control_check = Stretch(control, ARM_ZONES, skin_only=True)
-    soul, actions = load_source(donor, [row['action'] for row in donor_report['clips']])
+    from io_scene_ueformat.importer.import_context import UEFormatImport
+    from io_scene_ueformat.options import UEAnimOptions
+
+    if args.native_skeleton:
+        soul = load_native_skeleton(args.native_skeleton)
+        actions = {}
+    else:
+        action_names = [] if native_plan else [row['action'] for row in donor_report['clips']]
+        soul, actions = load_source(donor, action_names)
     assert 0 <= args.forearm_roll_share <= 1 and 0 <= args.neck_head_share <= 1
     transfer = Cc0Motion(soul, cc0, args.forearm_roll_share, args.neck_head_share)
     camera = setup_studio(scene)
@@ -380,16 +410,13 @@ def main():
             studio('textured')
         print('BAIQI_CC0_CASE', case_id, len(row['samples']), len(row['images']), flush=True)
 
-    for clip in donor_report['clips']:
+    for clip in (() if native_plan else donor_report['clips']):
         if args.case and clip['id'] not in args.case:
             continue
         samples = [{key: sample[key] for key in ('frame', 'value', 'label')} for sample in clip['samples']]
         assess(clip['id'], clip['group'], actions[clip['action']], samples)
 
-    from io_scene_ueformat.importer.import_context import UEFormatImport
-    from io_scene_ueformat.options import UEAnimOptions
-
-    for name in NATIVE_CLIPS:
+    for name in (() if native_plan else NATIVE_CLIPS):
         if args.case and name not in args.case:
             continue
         path = ROOT / 'repro/game_reference/animations' / (name + '.ueanim')
@@ -400,6 +427,25 @@ def main():
         samples = [{'frame': round(start + (stop - start) * fraction), 'value': fraction}
                    for fraction in (0., .25, .5, .75, 1.)]
         assess(name, 'neck' if args.native_neck_closeup else 'body', action, samples, file_hash(path))
+
+    if native_plan:
+        importer = UEFormatImport(UEAnimOptions(scale_factor=1., override_skeleton=soul, import_curves=False))
+        for clip in native_plan['clips']:
+            path = Path(clip['file'])
+            source_hash = file_hash(path)
+            if source_hash != clip['sha256']:
+                raise ValueError(f'Native motion changed after the plan was prepared: {path}')
+            importer.import_file(path)
+            action = soul.animation_data.action
+            if action is None:
+                raise ValueError(f'No animation imported for {path}')
+            start, stop = (float(frame) for frame in action.frame_range)
+            samples = [{**sample, 'frame': round(start + (stop - start)*sample['value'])} for sample in clip['samples']]
+            assess(clip['id'], 'body', action, samples, source_hash)
+            rows[-1]['native_case'] = clip['native_case']
+            rows[-1]['native_sequence'] = clip['native_sequence']
+            soul.animation_data.action = None
+            bpy.data.actions.remove(action)
 
     flags = []
     inherited_flags = []
@@ -415,7 +461,7 @@ def main():
                             inherited_flags.append({**flag, 'original_cc0_value': original})
                         else:
                             flags.append(flag)
-    coverage = (not args.case and not args.view and not args.sample_index and args.render == 'full'
+    coverage = (not args.case and not args.view and not args.sample_index and not native_plan and args.render == 'full'
                 and all(len(row['images']) == len(row['samples']) * 6 for row in rows))
     studio('textured')
     assert mesh_fingerprint(body) == body['baiqi_cc0_geometry_sha256']
@@ -428,6 +474,8 @@ def main():
                                  'views': args.view, 'sample_indices': args.sample_index},
               'forearm_roll_share': args.forearm_roll_share, 'neck_head_share': args.neck_head_share,
               'native_neck_closeup': args.native_neck_closeup,
+              'native_plan_sha256': file_hash(args.native_plan) if native_plan else None,
+              'native_source_skeleton_sha256': file_hash(args.native_skeleton) if args.native_skeleton else None,
               'face_closeup': args.face_closeup,
               'game_hair_shadows': args.game_hair_shadows,
               'full_render_coverage': coverage, 'flags': flags, 'inherited_cc0_flags': inherited_flags,

@@ -1,0 +1,462 @@
+{
+  "contacts": {
+    "30": {
+      "drive_tuned_129/coat_on": {
+        "poses": 18,
+        "changes": {
+          "lunge_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 153,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 151,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 102,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_075": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 106,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        },
+        "contacts_remaining": {
+          "lunge_025": {
+            "F00_001_01_Body_00_SKIN": 25,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_050": {
+            "F00_001_01_Body_00_SKIN": 151,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_075": {
+            "F00_001_01_Body_00_SKIN": 138,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_025": {
+            "F00_001_01_Body_00_SKIN": 108,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_050": {
+            "F00_001_01_Body_00_SKIN": 102,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_075": {
+            "F00_001_01_Body_00_SKIN": 106,
+            "BaiQi charcoal stocking cloth": 0
+          }
+        }
+      },
+      "drive_tuned_129/coat_off": {
+        "poses": 18,
+        "changes": {
+          "lunge_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 153,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 151,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 102,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_075": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 106,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        },
+        "contacts_remaining": {
+          "lunge_025": {
+            "F00_001_01_Body_00_SKIN": 25,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_050": {
+            "F00_001_01_Body_00_SKIN": 151,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_075": {
+            "F00_001_01_Body_00_SKIN": 138,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_025": {
+            "F00_001_01_Body_00_SKIN": 108,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_050": {
+            "F00_001_01_Body_00_SKIN": 102,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_075": {
+            "F00_001_01_Body_00_SKIN": 106,
+            "BaiQi charcoal stocking cloth": 0
+          }
+        }
+      },
+      "drive_tuned_recovery_129/coat_on": {
+        "poses": 10,
+        "changes": {},
+        "contacts_remaining": {}
+      },
+      "drive_tuned_recovery_129/coat_off": {
+        "poses": 10,
+        "changes": {},
+        "contacts_remaining": {}
+      }
+    },
+    "60": {
+      "drive_tuned_129/coat_on": {
+        "poses": 18,
+        "changes": {
+          "lunge_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 150,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 152,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 102,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        },
+        "contacts_remaining": {
+          "lunge_025": {
+            "F00_001_01_Body_00_SKIN": 25,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_050": {
+            "F00_001_01_Body_00_SKIN": 152,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_075": {
+            "F00_001_01_Body_00_SKIN": 138,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_025": {
+            "F00_001_01_Body_00_SKIN": 108,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_050": {
+            "F00_001_01_Body_00_SKIN": 102,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_075": {
+            "F00_001_01_Body_00_SKIN": 105,
+            "BaiQi charcoal stocking cloth": 0
+          }
+        }
+      },
+      "drive_tuned_129/coat_off": {
+        "poses": 18,
+        "changes": {
+          "lunge_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 150,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 152,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 102,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        },
+        "contacts_remaining": {
+          "lunge_025": {
+            "F00_001_01_Body_00_SKIN": 25,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_050": {
+            "F00_001_01_Body_00_SKIN": 152,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_075": {
+            "F00_001_01_Body_00_SKIN": 138,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_025": {
+            "F00_001_01_Body_00_SKIN": 108,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_050": {
+            "F00_001_01_Body_00_SKIN": 102,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_075": {
+            "F00_001_01_Body_00_SKIN": 105,
+            "BaiQi charcoal stocking cloth": 0
+          }
+        }
+      },
+      "drive_tuned_recovery_129/coat_on": {
+        "poses": 10,
+        "changes": {},
+        "contacts_remaining": {}
+      },
+      "drive_tuned_recovery_129/coat_off": {
+        "poses": 10,
+        "changes": {},
+        "contacts_remaining": {}
+      }
+    },
+    "120": {
+      "drive_tuned_129/coat_on": {
+        "poses": 18,
+        "changes": {
+          "lunge_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 158,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 156,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        },
+        "contacts_remaining": {
+          "lunge_025": {
+            "F00_001_01_Body_00_SKIN": 31,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_050": {
+            "F00_001_01_Body_00_SKIN": 156,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_075": {
+            "F00_001_01_Body_00_SKIN": 138,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_025": {
+            "F00_001_01_Body_00_SKIN": 108,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_050": {
+            "F00_001_01_Body_00_SKIN": 100,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_075": {
+            "F00_001_01_Body_00_SKIN": 105,
+            "BaiQi charcoal stocking cloth": 0
+          }
+        }
+      },
+      "drive_tuned_129/coat_off": {
+        "poses": 18,
+        "changes": {
+          "lunge_050": {
+            "128": {
+              "F00_001_01_Body_00_SKIN": 158,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "129": {
+              "F00_001_01_Body_00_SKIN": 156,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        },
+        "contacts_remaining": {
+          "lunge_025": {
+            "F00_001_01_Body_00_SKIN": 31,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_050": {
+            "F00_001_01_Body_00_SKIN": 156,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "lunge_075": {
+            "F00_001_01_Body_00_SKIN": 138,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_025": {
+            "F00_001_01_Body_00_SKIN": 108,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_050": {
+            "F00_001_01_Body_00_SKIN": 100,
+            "BaiQi charcoal stocking cloth": 0
+          },
+          "run_075": {
+            "F00_001_01_Body_00_SKIN": 105,
+            "BaiQi charcoal stocking cloth": 0
+          }
+        }
+      },
+      "drive_tuned_recovery_129/coat_on": {
+        "poses": 10,
+        "changes": {},
+        "contacts_remaining": {}
+      },
+      "drive_tuned_recovery_129/coat_off": {
+        "poses": 10,
+        "changes": {},
+        "contacts_remaining": {}
+      }
+    }
+  },
+  "captures": {
+    "engine_candidate_126": 400,
+    "engine_candidate_126_mask": 400,
+    "engine_candidate_126_rom": 720,
+    "engine_candidate_126_stress_30": 60,
+    "engine_candidate_126_stress_30_mask": 60,
+    "engine_candidate_126_stress_120": 60,
+    "engine_candidate_126_stress_120_mask": 60,
+    "engine_candidate_126_recovery_120": 80,
+    "engine_candidate_126_recovery_120_mask": 80
+  },
+  "head_frames_with_exact_rgb": 82,
+  "recovery_120_hz": {
+    "matched_views": 20,
+    "largest_added": 0,
+    "changed_views": {
+      "early_release_front.png": {
+        "exposed_128": 1,
+        "exposed_129": 0,
+        "largest_added": 0
+      }
+    }
+  },
+  "stress_30_hz": {
+    "matched_views": 15,
+    "largest_added": 0,
+    "changed_views": {}
+  },
+  "stress_120_hz": {
+    "matched_views": 15,
+    "largest_added": 0,
+    "changed_views": {}
+  },
+  "ordinary": {
+    "matched_views": 100,
+    "largest_added": 1,
+    "changed_views": {
+      "hips_forward_066_oblique.png": {
+        "exposed_128": 81,
+        "exposed_129": 80,
+        "largest_added": 0
+      },
+      "hips_forward_075_front.png": {
+        "exposed_128": 1,
+        "exposed_129": 2,
+        "largest_added": 1
+      },
+      "hips_forward_098_oblique.png": {
+        "exposed_128": 4,
+        "exposed_129": 0,
+        "largest_added": 0
+      },
+      "hips_forward_098_other_side.png": {
+        "exposed_128": 1,
+        "exposed_129": 0,
+        "largest_added": 0
+      },
+      "hips_forward_098_side.png": {
+        "exposed_128": 4,
+        "exposed_129": 0,
+        "largest_added": 0
+      }
+    }
+  },
+  "dense_native_motion": {
+    "matched_views": 140,
+    "largest_added": 1,
+    "changed_views": {
+      "lunge_012_oblique.png": {
+        "exposed_128": 57,
+        "exposed_129": 56,
+        "largest_added": 0
+      },
+      "lunge_044_front.png": {
+        "exposed_128": 3,
+        "exposed_129": 0,
+        "largest_added": 0
+      },
+      "lunge_044_oblique.png": {
+        "exposed_128": 182,
+        "exposed_129": 177,
+        "largest_added": 0
+      },
+      "lunge_056_front.png": {
+        "exposed_128": 0,
+        "exposed_129": 1,
+        "largest_added": 1
+      },
+      "lunge_056_side.png": {
+        "exposed_128": 1,
+        "exposed_129": 1,
+        "largest_added": 1
+      },
+      "lunge_062_oblique.png": {
+        "exposed_128": 294,
+        "exposed_129": 287,
+        "largest_added": 0
+      },
+      "lunge_069_oblique.png": {
+        "exposed_128": 42,
+        "exposed_129": 29,
+        "largest_added": 0
+      },
+      "lunge_069_rear.png": {
+        "exposed_128": 13,
+        "exposed_129": 9,
+        "largest_added": 0
+      },
+      "lunge_088_side.png": {
+        "exposed_128": 17,
+        "exposed_129": 14,
+        "largest_added": 0
+      }
+    }
+  },
+  "original_127_side_opening_pixels_in_129": 0
+}

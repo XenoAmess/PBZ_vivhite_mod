@@ -18,13 +18,14 @@ def cooked_path(asset):
             'Game': 'ProjectPBZ/Content/'}[mount] + name
 
 
-def export(packages, destination, command, arguments, mounted=None):
+def export(packages, destination, command, arguments, mounted=None, *, executable=None):
     env = os.environ.copy()
     env['PBZX_AES'] = (TOOLS / '_private/aes.txt').read_text().strip()
     env.pop('PBZX_EXTRA', None)
     if mounted:
         env['PBZX_EXTRA'] = str(mounted)
-    result = subprocess.run([str(TOOLS / 'PbzExport/PbzExport.exe'), str(packages), str(TOOLS / 'Mappings.usmap'),
+    executable = executable or TOOLS / 'PbzExport/PbzExport.exe'
+    result = subprocess.run([str(executable), str(packages), str(TOOLS / 'Mappings.usmap'),
                              str(TOOLS / 'oo2core_9_win64.dll'), str(destination), command, *arguments],
                             env=env, capture_output=True, text=True, encoding='utf-8', errors='replace')
     (destination / f'{command}.log').write_text(result.stdout + '\n' + result.stderr, encoding='utf-8')

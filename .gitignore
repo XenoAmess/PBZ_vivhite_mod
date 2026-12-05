@@ -9,6 +9,14 @@
 /artifacts/
 /build/
 /output/
+/docs/assets/*.zip
+/docs/assets/Delta_front_reference.png
+/docs/BaiQi_150_Review_Handover.md
+/docs/BaiQi_256_Review_Handover.md
+/docs/BaiQi_611_External_Rendering.md
+/qa/local/
+/qa/figures/baiqi_146_turn_landing_recheck/
+/qa/observations/baiqi_146_turn_landing_recheck.md
 __pycache__/
 *.py[cod]
 *.msi

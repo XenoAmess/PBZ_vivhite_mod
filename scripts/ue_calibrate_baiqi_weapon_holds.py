@@ -28,7 +28,8 @@ def main():
     body = unreal.load_asset(BODY_PACKAGES[0])
     skeleton = json.loads(tool.dump_ref_skeleton(body))
     steps = bridge_steps(skeleton, calibration, follow_grip=True)
-    graph = attach_bridge(body, steps, 'ABP_AdultBaiQi', own)
+    prepared = json.loads((INPUT / 'form_inputs.json').read_text(encoding='utf-8'))[form]
+    graph = attach_bridge(body, steps, 'ABP_AdultBaiQi', own, skirt_profile=prepared.get('skirt_cloth_profile', ''))
     assert asset_library.save_loaded_asset(body)
 
     motion = ROOT / 'build/baiqi_054_game_inputs/native_motion/native_motion_inputs.json'

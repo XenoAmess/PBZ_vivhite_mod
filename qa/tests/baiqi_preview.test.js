@@ -14,6 +14,7 @@ test("restores animation post-processing for the BaiQi preview and releases the 
     let disabled = true;
     let playCount = 0;
     let pending;
+    let expired = false;
     const evidence = [];
     const writes = [];
     const mesh = {
@@ -32,7 +33,13 @@ test("restores animation post-processing for the BaiQi preview and releases the 
     };
     const ue = {
         GameplayStatics: { GetGameMode: () => ({ getActivePreviewDoll: () => ({ Mesh: mesh }) }) },
-        KismetSystemLibrary: { IsValid: Boolean, GetPathName: asset => asset.path },
+        KismetSystemLibrary: {
+            IsValid: value => {
+                if (expired && value === mesh) throw new Error("passing a invalid object");
+                return Boolean(value);
+            },
+            GetPathName: asset => asset.path,
+        },
         Object: { Load: () => ({}) },
     };
     const context = {
@@ -54,9 +61,17 @@ test("restores animation post-processing for the BaiQi preview and releases the 
         "PREVIEW_POSE driver=50.0 visible=40.0",
     ]);
     assert.equal(playCount, 1);
+    disabled = true;
+    pending();
+    pending();
+    assert.deepEqual(writes, [false, false]);
+    assert.equal(playCount, 2);
     selected = "/HuaShira/Hun";
     pending();
-    assert.deepEqual(writes, [false, true]);
-    stop();
+    assert.deepEqual(writes, [false, false, true]);
+    selected = baiqi;
+    pending();
+    expired = true;
+    assert.doesNotThrow(stop);
     assert.equal(pending, undefined);
 });

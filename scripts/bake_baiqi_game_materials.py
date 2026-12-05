@@ -7,6 +7,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+from baiqi_neck_rear_pigment import REAR_PIGMENT_SRGB, rear_pigment_mask
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -43,8 +45,16 @@ def neck_pigment(record):
     factor = np.clip((1.358 - height) / .032, 0., 1.)[:, None]
     factor = factor * factor * (3. - 2. * factor)
     neck, arm = (linear(np.asarray(record[key])) for key in ('neck_srgb', 'arm_srgb'))
-    rgb = srgb(arm * (1. - factor) + neck * factor)
-    return np.repeat(np.column_stack((rgb, np.ones(len(rgb))))[:, None, :], 32, axis=1)
+    base = arm * (1. - factor) + neck * factor
+    strength = record.get('rear_strength', 0.)
+    rgb = np.repeat(base[:, None, :], 32, axis=1)
+    if strength:
+        u = (np.arange(rgb.shape[1]) + .5) / rgb.shape[1]
+        v = (height - low) / (high - low)
+        mix = strength * rear_pigment_mask(u[None, :], v[:, None])[..., None]
+        target = linear(np.array(REAR_PIGMENT_SRGB) / 255.)
+        rgb = rgb * (1. - mix) + target * mix
+    return np.concatenate((srgb(rgb), np.ones((*rgb.shape[:2], 1))), axis=-1)
 
 
 def bake_texture(directory, material, record):

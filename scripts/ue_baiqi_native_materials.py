@@ -13,16 +13,18 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from baiqi_artwork_shadow import set_baiqi_artwork_shadows
 from ue_stage_baiqi_adult_form import INPUT, BODY_PACKAGES, assign_materials
 from ue_build_baiqi_forms import asset_library, assets, cached_asset, slug, tool
+from ue_baiqi_surface_graph import add_hair_underside, add_surface
 
 
 PREFIX = os.environ.get('PBZ_BAIQI_NATIVE_PREFIX', '/HuaShira/Mods/BaiQi054/Shared/Native')
 STOCK = '/Game/PBZContent/Characters/Hero/Hun_New_V2b/Material/'
 CLOTH = STOCK + 'MI_ZeroHun_Cloth_02_b'
 HAIR = STOCK + 'Hun_Status/MI_ZeroHun_HairCard_Health'
+FRINGE = 'BaiQi bob front appearance'
 MEL = unreal.MaterialEditingLibrary
 
 
-def texture(name, *, normal=False, linear=False):
+def texture(name, *, normal=False, linear=False, virtual=True):
     folder = PREFIX + '/Textures'
     path = folder + '/' + name
     image = unreal.load_asset(path) if asset_library.does_asset_exist(path) else None
@@ -40,7 +42,9 @@ def texture(name, *, normal=False, linear=False):
     image.set_editor_property('srgb', not (normal or linear))
     image.set_editor_property('compression_no_alpha', True)
     image.set_editor_property('power_of_two_mode', unreal.TexturePowerOfTwoSetting.NONE)
-    image.set_editor_property('virtual_texture_streaming', True)
+    image.set_editor_property('virtual_texture_streaming', virtual)
+    if not virtual:
+        image.set_editor_property('never_stream', True)
     if normal:
         image.set_editor_property('compression_settings', unreal.TextureCompressionSettings.TC_NORMALMAP)
     elif linear:
@@ -49,8 +53,40 @@ def texture(name, *, normal=False, linear=False):
     return image
 
 
+def build_fringe_instance(instance_name, finish):
+    stem = hashlib.sha256(FRINGE.encode()).hexdigest()[:14]
+    maps = {'Albedo': texture('T_BaiQiNative_' + stem, virtual=False),
+            'Normals': texture(finish['normal'], normal=True, virtual=False),
+            'Mix': texture(finish['mix'], linear=True, virtual=False)}
+    parent = cached_asset(PREFIX + '/Materials', 'M_BaiQiFringeUnderside', unreal.Material, unreal.MaterialFactoryNew())
+    MEL.delete_all_material_expressions(parent)
+    parent.set_editor_property('two_sided', True)
+    parent.set_editor_property('used_with_skeletal_mesh', True)
+    parent.set_editor_property('used_with_morph_targets', True)
+    albedo = add_surface(parent, lambda name, _kind: maps[name])
+    add_hair_underside(parent, albedo)
+    MEL.recompile_material(parent)
+    assert asset_library.save_loaded_asset(parent)
+
+    material = cached_asset(PREFIX + '/Materials', instance_name, unreal.MaterialInstanceConstant,
+                            unreal.MaterialInstanceConstantFactoryNew())
+    MEL.set_material_instance_parent(material, parent)
+    tool.clear_material_instance_parameters(material)
+    for name, image in maps.items():
+        tool.set_material_texture_parameter(material, name, 0, -1, image)
+    for name, value in [('Specular', finish['specular']), ('NormalStrength', finish['normal_strength']),
+                        ('HairInsideAmbient', finish['inside_ambient'])]:
+        tool.set_material_scalar_parameter(material, name, 0, -1, value)
+    MEL.update_material_instance(material)
+    assert asset_library.save_loaded_asset(material)
+    return material
+
+
 def instance(name, kind, parents, neutral, finish):
     stem = hashlib.sha256(name.encode()).hexdigest()[:14]
+    if 'inside_ambient' in finish:
+        assert name == FRINGE and kind not in {'hidden', 'masked'}
+        return build_fringe_instance('MI_BaiQi_' + stem, finish)
     material = cached_asset(PREFIX + '/Materials', 'MI_BaiQi_' + stem, unreal.MaterialInstanceConstant,
                             unreal.MaterialInstanceConstantFactoryNew())
     masked = kind in {'hidden', 'masked'}

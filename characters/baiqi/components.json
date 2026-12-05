@@ -28,7 +28,9 @@
         "BaiQi S1",
         "BaiQi S2",
         "BaiQi S3",
-        "BaiQi S4"
+        "BaiQi S4",
+        "BaiQi_FemaleFoundation",
+        "BaiQi_Source_State_Controller"
       ],
       "verification_images": [],
       "notes": []
@@ -71,8 +73,10 @@
       "target_objects": [
         "BaiQi black gold headdress",
         "BaiQi bob front",
+        "BaiQi crown under hair",
         "BaiQi glasses temple -1",
         "BaiQi glasses temple 1",
+        "BaiQi optional ponytail back volume",
         "BaiQi optional ponytails",
         "BaiQi rear hair clump 0",
         "BaiQi rear hair clump 1",
@@ -164,8 +168,6 @@
         "BaiQi coat side back",
         "BaiQi coat side seam -1",
         "BaiQi coat side seam 1",
-        "BaiQi fitted shoulder coverage l",
-        "BaiQi fitted shoulder coverage r",
         "BaiQi open coat front and lapels"
       ],
       "verification_images": [],
@@ -213,8 +215,6 @@
       "target_objects": [
         "BaiQi anatomical sleeve l",
         "BaiQi anatomical sleeve r",
-        "BaiQi fitted shoulder coverage l",
-        "BaiQi fitted shoulder coverage r",
         "BaiQi gold cuff edge l",
         "BaiQi gold cuff edge r",
         "BaiQi navy arm ribbon",
@@ -263,6 +263,8 @@
       ],
       "migration_status": "assembled_pending_review",
       "target_objects": [
+        "BaiQi crown under hair",
+        "BaiQi optional short rear hair cap",
         "BaiQi rear hair clump 0",
         "BaiQi rear hair clump 1",
         "BaiQi rear hair clump 10",
@@ -305,8 +307,12 @@
       "drawables": [],
       "migration_status": "assembled_pending_review",
       "target_objects": [
-        "BaiQi boot foundation",
-        "BaiQi fitted boot upper",
+        "BaiQi closed anatomical boot l",
+        "BaiQi closed anatomical boot r",
+        "BaiQi folded boot tab l -1",
+        "BaiQi folded boot tab l 1",
+        "BaiQi folded boot tab r -1",
+        "BaiQi folded boot tab r 1",
         "BaiQi_FemaleFoundation"
       ],
       "verification_images": [],
@@ -350,6 +356,7 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi bob front",
+        "BaiQi crown under hair",
         "BaiQi_FemaleFoundation"
       ],
       "verification_images": [],
@@ -389,6 +396,7 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
         "BaiQi optional ponytails"
       ],
       "verification_images": [],
@@ -621,7 +629,6 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi anatomical sleeve r",
-        "BaiQi fitted shoulder coverage r",
         "BaiQi gold cuff edge r",
         "BaiQi navy arm ribbon",
         "BaiQi white sleeve cuff r"
@@ -646,7 +653,6 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi anatomical sleeve l",
-        "BaiQi fitted shoulder coverage l",
         "BaiQi gold cuff edge l",
         "BaiQi white sleeve cuff l"
       ],
@@ -667,8 +673,7 @@
       ],
       "migration_status": "assembled_pending_review",
       "target_objects": [
-        "BaiQi boot foundation",
-        "BaiQi fitted boot upper"
+        "BaiQi closed anatomical boot r"
       ],
       "verification_images": [],
       "notes": []
@@ -687,8 +692,7 @@
       ],
       "migration_status": "assembled_pending_review",
       "target_objects": [
-        "BaiQi boot foundation",
-        "BaiQi fitted boot upper"
+        "BaiQi closed anatomical boot l"
       ],
       "verification_images": [],
       "notes": []
@@ -722,8 +726,9 @@
       ],
       "migration_status": "assembled_pending_review",
       "target_objects": [
-        "BaiQi boot foundation",
-        "BaiQi fitted boot upper"
+        "BaiQi closed anatomical boot r",
+        "BaiQi folded boot tab r -1",
+        "BaiQi folded boot tab r 1"
       ],
       "verification_images": [],
       "notes": []
@@ -740,8 +745,9 @@
       ],
       "migration_status": "assembled_pending_review",
       "target_objects": [
-        "BaiQi boot foundation",
-        "BaiQi fitted boot upper"
+        "BaiQi closed anatomical boot l",
+        "BaiQi folded boot tab l -1",
+        "BaiQi folded boot tab l 1"
       ],
       "verification_images": [],
       "notes": []
@@ -810,6 +816,7 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi bob front",
+        "BaiQi crown under hair",
         "BaiQi_FemaleFoundation"
       ],
       "verification_images": [],
@@ -877,6 +884,7 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
         "BaiQi optional ponytails"
       ],
       "verification_images": [],
@@ -892,6 +900,7 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
         "BaiQi optional ponytails"
       ],
       "verification_images": [],
@@ -919,6 +928,7 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
         "BaiQi optional ponytails"
       ],
       "verification_images": [],
@@ -934,6 +944,7 @@
       "migration_status": "assembled_pending_review",
       "target_objects": [
         "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
         "BaiQi optional ponytails"
       ],
       "verification_images": [],
@@ -7346,6 +7357,3250 @@
   ],
   "accepted_components": 0,
   "mapped_components": 98,
-  "candidate": "output/live2d_delta/baiqi_component_assembly_009/BaiQi_Assembly.blend",
-  "model_sha256": "5e3a17ec5f21fde57820dd79d59d541c0ab1b159e857e0c4a9e82186e217f228"
+  "candidate": "output/live2d_delta/baiqi_component_assembly_025/BaiQi_Assembly.blend",
+  "model_sha256": "8da738e60382eec8a7136331292205994889f0f7429f72cfe1e1cb93ee3747e3",
+  "drawables": [
+    {
+      "id": "Screen",
+      "part": "Part",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_screen"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh2",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh5",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh6",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh8",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh9",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh11",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh12",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh14",
+      "part": "Part4",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_rings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh15",
+      "part": "Part4",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_rings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh16",
+      "part": "Part4",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_rings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh0",
+      "part": "Part2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_core",
+        "BaiQi machine_rings",
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh17",
+      "part": "Fhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi crown under hair",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh19",
+      "part": "Fhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi crown under hair",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh21",
+      "part": "Fhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi crown under hair",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh23",
+      "part": "Fhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi crown under hair",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh24",
+      "part": "Fhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi crown under hair",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh26",
+      "part": "Fhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi crown under hair",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh27",
+      "part": "Fhair",
+      "role": "hair_cast_shadow_baked_on_face",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh29",
+      "part": "Mhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh30",
+      "part": "Mhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh31",
+      "part": "Mhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh32",
+      "part": "Mhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh33",
+      "part": "Mhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "FHighLight",
+      "part": "Hair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi crown under hair",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh36",
+      "part": "Part6",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh37",
+      "part": "Part6",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh38",
+      "part": "Part7",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh39",
+      "part": "Part7",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh41",
+      "part": "Part8",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh42",
+      "part": "Part8",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh43",
+      "part": "Part9",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh44",
+      "part": "Part9",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh40",
+      "part": "Part5",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh58",
+      "part": "M2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh59",
+      "part": "M2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh60",
+      "part": "M3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh61",
+      "part": "M4",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "blood",
+      "part": "M5",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "shocked",
+      "part": "M6",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Glasses2",
+      "part": "Glasses",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi glasses temple -1",
+        "BaiQi glasses temple 1",
+        "BaiQi round gold glasses"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh63",
+      "part": "Glasses",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi glasses temple -1",
+        "BaiQi glasses temple 1",
+        "BaiQi round gold glasses"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh64",
+      "part": "Glasses",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi glasses temple -1",
+        "BaiQi glasses temple 1",
+        "BaiQi round gold glasses"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh65",
+      "part": "Glasses",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi glasses temple -1",
+        "BaiQi glasses temple 1",
+        "BaiQi round gold glasses"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh66",
+      "part": "M7",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh67",
+      "part": "M7",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh68",
+      "part": "M7",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh69",
+      "part": "M7",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh70",
+      "part": "M8",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh72",
+      "part": "M8",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh74",
+      "part": "M9",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh75",
+      "part": "M9",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Tear2",
+      "part": "Tear",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "DropTear",
+      "part": "Tear",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh78",
+      "part": "Part18",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh79",
+      "part": "Part18",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh80",
+      "part": "Part18",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh81",
+      "part": "Part18",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh83",
+      "part": "Part20",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh84",
+      "part": "Part20",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh85",
+      "part": "Part20",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Pupil2",
+      "part": "Pupil",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh87",
+      "part": "Pupil",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh88",
+      "part": "Part19",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh89",
+      "part": "Part19",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh76",
+      "part": "Part17",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh77",
+      "part": "Part17",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh90",
+      "part": "Part17",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh103",
+      "part": "Part23",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh104",
+      "part": "Part23",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh92",
+      "part": "Part21",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Nose2",
+      "part": "Nose",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh106",
+      "part": "Nose",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "M",
+      "part": "M10",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "M12",
+      "part": "M11",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "M14",
+      "part": "M13",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "TUlip",
+      "part": "Tlip",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "TBlip",
+      "part": "Tlip",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh110",
+      "part": "Bteeth",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh111",
+      "part": "Bteeth",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Mouth2",
+      "part": "Mouth",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh114",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh117",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh120",
+      "part": "Part27",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh121",
+      "part": "Part27",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Bow",
+      "part": "Part26",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh132",
+      "part": "Collar",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi fitted white blouse",
+        "BaiQi shirt_collar"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh135",
+      "part": "Shirt2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi fitted white blouse"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Shirt3",
+      "part": "Shirt2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi fitted white blouse"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh136",
+      "part": "Neck",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh137",
+      "part": "Neck",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh138",
+      "part": "Neck",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh139",
+      "part": "Neck",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Clip",
+      "part": "Solar",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi open coat front and lapels"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "earth",
+      "part": "Solar",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi open coat front and lapels"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "sol",
+      "part": "Solar",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi open coat front and lapels"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "line",
+      "part": "Solar",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi open coat front and lapels"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh143",
+      "part": "Coat",
+      "role": "exposed_skin_reference",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh144",
+      "part": "Coat",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi coat side back",
+        "BaiQi coat side seam -1",
+        "BaiQi coat side seam 1",
+        "BaiQi open coat front and lapels"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh145",
+      "part": "Part30",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh146",
+      "part": "Part30",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh147",
+      "part": "Part30",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh148",
+      "part": "Part30",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh149",
+      "part": "Part29",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh150",
+      "part": "Part29",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh151",
+      "part": "Part29",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "GW",
+      "part": "Part29",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh152",
+      "part": "Part29",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh153",
+      "part": "Part29",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh154",
+      "part": "Part29",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy gold laced girdle"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Ring2",
+      "part": "Ring",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi wrist band r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh161",
+      "part": "Part34",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi optional hand_ring"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh162",
+      "part": "Part34",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi optional hand_ring"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh163",
+      "part": "Part34",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi optional hand_ring"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Ring4",
+      "part": "Ring3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi wrist band l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh170",
+      "part": "Part37",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh171",
+      "part": "Part37",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh172",
+      "part": "Part37",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh173",
+      "part": "Part37",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh174",
+      "part": "Part37",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh175",
+      "part": "Sleeve",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge r",
+        "BaiQi white sleeve cuff r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh176",
+      "part": "Sleeve",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge r",
+        "BaiQi white sleeve cuff r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh177",
+      "part": "Sleeve",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge r",
+        "BaiQi white sleeve cuff r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh178",
+      "part": "Sleeve",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge r",
+        "BaiQi white sleeve cuff r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh179",
+      "part": "Bandage",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy arm ribbon"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh180",
+      "part": "Bandage",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy arm ribbon"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh181",
+      "part": "Bandage",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy arm ribbon"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Bandage2",
+      "part": "Bandage",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi navy arm ribbon"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh182",
+      "part": "Part38",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge r",
+        "BaiQi navy arm ribbon",
+        "BaiQi white sleeve cuff r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh183",
+      "part": "Part38",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge r",
+        "BaiQi navy arm ribbon",
+        "BaiQi white sleeve cuff r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh185",
+      "part": "Part38",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge r",
+        "BaiQi navy arm ribbon",
+        "BaiQi white sleeve cuff r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh186",
+      "part": "Sleeve2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi gold cuff edge l",
+        "BaiQi white sleeve cuff l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh187",
+      "part": "Sleeve2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi gold cuff edge l",
+        "BaiQi white sleeve cuff l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh188",
+      "part": "Sleeve2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi gold cuff edge l",
+        "BaiQi white sleeve cuff l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh189",
+      "part": "Sleeve2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi gold cuff edge l",
+        "BaiQi white sleeve cuff l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh190",
+      "part": "Part39",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi gold cuff edge l",
+        "BaiQi white sleeve cuff l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh191",
+      "part": "Part39",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi gold cuff edge l",
+        "BaiQi white sleeve cuff l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh192",
+      "part": "Part39",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi gold cuff edge l",
+        "BaiQi white sleeve cuff l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh193",
+      "part": "Part39",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi gold cuff edge l",
+        "BaiQi white sleeve cuff l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Body2",
+      "part": "Body",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve l",
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge l",
+        "BaiQi gold cuff edge r",
+        "BaiQi navy arm ribbon",
+        "BaiQi optional hand_ring",
+        "BaiQi white sleeve cuff l",
+        "BaiQi white sleeve cuff r",
+        "BaiQi wrist band l",
+        "BaiQi wrist band r",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh194",
+      "part": "Skirt",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi pleated skirt"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh195",
+      "part": "Skirt",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi pleated skirt"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh196",
+      "part": "Skirt",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi pleated skirt"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Skirt2",
+      "part": "Skirt",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi pleated skirt"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh197",
+      "part": "Skirt",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi pleated skirt"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh198",
+      "part": "Skirt",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi pleated skirt"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh199",
+      "part": "Skirt",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi pleated skirt"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh200",
+      "part": "Bhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi crown under hair",
+        "BaiQi optional short rear hair cap",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh201",
+      "part": "Bhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi crown under hair",
+        "BaiQi optional short rear hair cap",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh202",
+      "part": "Bhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi crown under hair",
+        "BaiQi optional short rear hair cap",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh203",
+      "part": "Part41",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Shose",
+      "part": "Part41",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh205",
+      "part": "Part41",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh206",
+      "part": "Part42",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Shose2",
+      "part": "Part42",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh208",
+      "part": "Part42",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh209",
+      "part": "Leg2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh210",
+      "part": "Leg2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh211",
+      "part": "Part43",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot r",
+        "BaiQi folded boot tab r -1",
+        "BaiQi folded boot tab r 1"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh212",
+      "part": "Part43",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot r",
+        "BaiQi folded boot tab r -1",
+        "BaiQi folded boot tab r 1"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh213",
+      "part": "Part44",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot l",
+        "BaiQi folded boot tab l -1",
+        "BaiQi folded boot tab l 1"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh214",
+      "part": "Part44",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot l",
+        "BaiQi folded boot tab l -1",
+        "BaiQi folded boot tab l 1"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh215",
+      "part": null,
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi coat side back"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh28",
+      "part": "Fhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi crown under hair",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh216",
+      "part": "Part11",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh217",
+      "part": "Part11",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh218",
+      "part": "Part12",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh219",
+      "part": "Part12",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh221",
+      "part": "Part13",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh222",
+      "part": "Part13",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh223",
+      "part": "Part14",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh224",
+      "part": "Part14",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh35",
+      "part": "Part6",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh45",
+      "part": "Part7",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh46",
+      "part": "Part8",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh47",
+      "part": "Part9",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh225",
+      "part": "Part11",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh226",
+      "part": "Part12",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh227",
+      "part": "Part13",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh56",
+      "part": "Part14",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh228",
+      "part": "Part21",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh229",
+      "part": "Pupil3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh91",
+      "part": "Pupil3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Pupil5",
+      "part": "Pupil3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh86",
+      "part": "Pupil",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh82",
+      "part": "Part18",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh102",
+      "part": "Part24",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh101",
+      "part": "Part24",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh232",
+      "part": "Part22",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh231",
+      "part": "Part22",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh100",
+      "part": "Part22",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh99",
+      "part": "Part22",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh98",
+      "part": "Part22",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh93",
+      "part": "Part21",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "DropTear3",
+      "part": "Tear",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Tear5",
+      "part": "Tear",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh18",
+      "part": "Fhair",
+      "role": "hair_cast_shadow_baked_on_face",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh20",
+      "part": "Fhair",
+      "role": "hair_cast_shadow_baked_on_face",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh22",
+      "part": "Fhair",
+      "role": "hair_cast_shadow_baked_on_face",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh25",
+      "part": "Fhair",
+      "role": "hair_cast_shadow_baked_on_face",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Facecolor",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh116",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh234",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh54",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh115",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh235",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh233",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh48",
+      "part": "Mhair",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi rear hair clump 0",
+        "BaiQi rear hair clump 1",
+        "BaiQi rear hair clump 10",
+        "BaiQi rear hair clump 11",
+        "BaiQi rear hair clump 12",
+        "BaiQi rear hair clump 13",
+        "BaiQi rear hair clump 14",
+        "BaiQi rear hair clump 15",
+        "BaiQi rear hair clump 16",
+        "BaiQi rear hair clump 17",
+        "BaiQi rear hair clump 18",
+        "BaiQi rear hair clump 19",
+        "BaiQi rear hair clump 2",
+        "BaiQi rear hair clump 20",
+        "BaiQi rear hair clump 21",
+        "BaiQi rear hair clump 22",
+        "BaiQi rear hair clump 3",
+        "BaiQi rear hair clump 4",
+        "BaiQi rear hair clump 5",
+        "BaiQi rear hair clump 6",
+        "BaiQi rear hair clump 7",
+        "BaiQi rear hair clump 8",
+        "BaiQi rear hair clump 9"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh49",
+      "part": "Part10",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold headdress"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh94",
+      "part": "Part24",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh62",
+      "part": "ArtMesh55_Skinning",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh71",
+      "part": "ArtMesh55_Skinning",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh73",
+      "part": "ArtMesh55_Skinning",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh95",
+      "part": "ArtMesh55_Skinning",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh96",
+      "part": "ArtMesh55_Skinning",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh97",
+      "part": "ArtMesh55_Skinning",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh105",
+      "part": "ArtMesh55_Skinning",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh220",
+      "part": "ArtMesh55_Skinning",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh230",
+      "part": "ArtMesh55_Skinning",
+      "role": "non_renderable_skinning_anchor",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh245",
+      "part": "ArtMesh55_Skinning2",
+      "role": "non_renderable_skinning_anchor",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh244",
+      "part": "ArtMesh55_Skinning2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh243",
+      "part": "ArtMesh55_Skinning2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh242",
+      "part": "ArtMesh55_Skinning2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh241",
+      "part": "ArtMesh55_Skinning2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh240",
+      "part": "ArtMesh55_Skinning2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh239",
+      "part": "ArtMesh55_Skinning2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh238",
+      "part": "ArtMesh55_Skinning2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh237",
+      "part": "ArtMesh55_Skinning2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi bob front",
+        "BaiQi optional ponytail back volume",
+        "BaiQi optional ponytails"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh113",
+      "part": "Mouth3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh118",
+      "part": "Bteeth",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh109",
+      "part": "Uteeth",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh57",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh107",
+      "part": "M1",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Tongue",
+      "part": "Bteeth",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh108",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh246",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh247",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh248",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh249",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh250",
+      "part": "Face2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh125",
+      "part": "Part27",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh124",
+      "part": "Part27",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh128",
+      "part": "Part28",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh127",
+      "part": "Part28",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh126",
+      "part": "Part28",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh131",
+      "part": "Part28",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh129",
+      "part": "Part28",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh130",
+      "part": "Part28",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh122",
+      "part": "Part27",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh123",
+      "part": "Part27",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh119",
+      "part": "Part27",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh251",
+      "part": "Part27",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh253",
+      "part": "Part28",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh252",
+      "part": "Part28",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi black gold bow tie"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh254",
+      "part": "Collar",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi fitted white blouse",
+        "BaiQi shirt_collar"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh142",
+      "part": "Coat",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi coat side back",
+        "BaiQi coat side seam -1",
+        "BaiQi coat side seam 1",
+        "BaiQi open coat front and lapels"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh141",
+      "part": "Solar",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi open coat front and lapels"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh140",
+      "part": "Solar",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi open coat front and lapels"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh34",
+      "part": "Part41",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh50",
+      "part": "Part42",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi closed anatomical boot l"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh258",
+      "part": "Part32",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh257",
+      "part": "Part32",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh256",
+      "part": "Part32",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh255",
+      "part": "Part32",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh207",
+      "part": "Part32",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh204",
+      "part": "Part32",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh155",
+      "part": "Part36",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh156",
+      "part": "Part36",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh157",
+      "part": "Part36",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh158",
+      "part": "Part36",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh159",
+      "part": "Part36",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh160",
+      "part": "Part36",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh184",
+      "part": "Part38",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi anatomical sleeve r",
+        "BaiQi gold cuff edge r",
+        "BaiQi navy arm ribbon",
+        "BaiQi white sleeve cuff r"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh51",
+      "part": "Part33",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi optional hand_ring",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ImaskR",
+      "part": "Part23",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ImaskL",
+      "part": "Part19",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "Mmask",
+      "part": "Part2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_core",
+        "BaiQi machine_rings",
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh4",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh52",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh7",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh10",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh13",
+      "part": "Part3",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh3",
+      "part": "Part2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_core",
+        "BaiQi machine_rings",
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh1",
+      "part": "Part2",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_core",
+        "BaiQi machine_rings",
+        "BaiQi machine_wings"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh",
+      "part": "Part",
+      "role": "appearance_or_geometry_on_mapped_part",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi machine_screen"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "S1",
+      "part": "Part40",
+      "role": "individual_constellation_layer",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi S1"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "S2",
+      "part": "Part40",
+      "role": "individual_constellation_layer",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi S2"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "S3",
+      "part": "Part40",
+      "role": "individual_constellation_layer",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi S3"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "S4",
+      "part": "Part40",
+      "role": "individual_constellation_layer",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi S4"
+      ],
+      "verification_images": []
+    },
+    {
+      "id": "ArtMesh53",
+      "part": "Part40",
+      "role": "global_multiply_material_state_with_inverted_iris_mask",
+      "migration_status": "mapped_pending_review",
+      "target_objects": [
+        "BaiQi_Source_State_Controller",
+        "BaiQi_FemaleFoundation"
+      ],
+      "verification_images": []
+    }
+  ]
 }

@@ -13,6 +13,8 @@ import unreal
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from baiqi_artwork_shadow import set_baiqi_artwork_shadows
+from ue_baiqi_ornament_graph import add_ornament_ambient
+from ue_baiqi_surface_graph import add_hair_underside, add_surface
 CONTENT = '/Game/BaiQiBridgeProbe/OfflinePreview'
 FORMS = ('coat_on', 'coat_off')
 FACE = 'BaiQi original face appearance'
@@ -87,62 +89,48 @@ def texture(inputs, name, kind):
     return result
 
 
-def preview_parent(inputs, masked, show_mix):
+def preview_parent(inputs, masked, show_mix, hair_underside=False, *, two_sided=True, ornament_fill=False,
+                   ornament_dark_texels_only=False, ornament_front_faces_only=False, ornament_separate_gold=False):
     name = 'M_BaiQiOfflineMasked' if masked else 'M_BaiQiOfflineOpaque'
     folder = CONTENT + '/Session'
     _, name = ASSETS.create_unique_asset_name(f'{folder}/{name}', '')
     material = ASSETS.create_asset(name, folder, unreal.Material, unreal.MaterialFactoryNew())
-    material.set_editor_property('two_sided', True)
+    material.set_editor_property('two_sided', two_sided)
     material.set_editor_property('used_with_skeletal_mesh', True)
-    sampler = unreal.MaterialSamplerType
-    properties = unreal.MaterialProperty
-
-    def sample(name, default, kind, position):
-        node = EDIT.create_material_expression(material, unreal.MaterialExpressionTextureSampleParameter2D, *position)
-        node.set_editor_property('parameter_name', name)
-        node.set_editor_property('texture', texture(inputs, default, kind))
-        types = {'color': sampler.SAMPLERTYPE_COLOR, 'normal': sampler.SAMPLERTYPE_NORMAL, 'masks': sampler.SAMPLERTYPE_MASKS}
-        node.set_editor_property('sampler_type', types[kind])
-        return node
-
-    albedo = sample('Albedo', f'T_BaiQiNative_{stem(FACE)}', 'color', (-450, 0))
-    mix = sample('Mix', 'T_BaiQiNative_Mix', 'masks', (-450, 150))
-    normals = sample('Normals', 'T_BaiQiNative_FlatNormal', 'normal', (-620, 340))
-    assert EDIT.connect_material_property(mix if show_mix else albedo, 'RGB', properties.MP_BASE_COLOR)
-    for channel, prop in [('R', properties.MP_AMBIENT_OCCLUSION), ('G', properties.MP_ROUGHNESS), ('B', properties.MP_METALLIC)]:
-        assert EDIT.connect_material_property(mix, channel, prop)
-    specular = EDIT.create_material_expression(material, unreal.MaterialExpressionScalarParameter, -190, 180)
-    specular.set_editor_property('parameter_name', 'Specular')
-    specular.set_editor_property('default_value', .19)
-    assert EDIT.connect_material_property(specular, '', properties.MP_SPECULAR)
-    strength = EDIT.create_material_expression(material, unreal.MaterialExpressionScalarParameter, -620, 450)
-    strength.set_editor_property('parameter_name', 'NormalStrength')
-    strength.set_editor_property('default_value', 0.)
-    forward = EDIT.create_material_expression(material, unreal.MaterialExpressionConstant3Vector, -620, 530)
-    forward.set_editor_property('constant', unreal.LinearColor(0., 0., 1., 1.))
-    blend = EDIT.create_material_expression(material, unreal.MaterialExpressionLinearInterpolate, -220, 390)
-    for expression, pin in [(forward, 'A'), (normals, 'B'), (strength, 'Alpha')]:
-        assert EDIT.connect_material_expressions(expression, '', blend, pin)
-    assert EDIT.connect_material_property(blend, '', properties.MP_NORMAL)
-    if masked:
-        material.set_editor_property('blend_mode', unreal.BlendMode.BLEND_MASKED)
-        alpha = sample('Opacity', 'T_BaiQiNative_NeutralWhite', 'masks', (-460, 640))
-        assert EDIT.connect_material_property(alpha, 'R', properties.MP_OPACITY_MASK)
+    if os.environ.get('PBZ_BAIQI_READ_CALF_CLEARANCE') == '1':
+        material.set_editor_property('used_with_morph_targets', True)
+    defaults = {'Albedo': f'T_BaiQiNative_{stem(FACE)}', 'Mix': 'T_BaiQiNative_Mix',
+                'Normals': 'T_BaiQiNative_FlatNormal', 'Opacity': 'T_BaiQiNative_NeutralWhite'}
+    albedo = add_surface(material, lambda name, kind: texture(inputs, defaults[name], kind),
+                         masked=masked, show_mix=show_mix)
+    if hair_underside:
+        assert not masked and not show_mix
+        add_hair_underside(material, albedo)
+    if ornament_fill:
+        assert not masked and not show_mix and not hair_underside and two_sided
+        add_ornament_ambient(material, albedo, dark_texels_only=ornament_dark_texels_only,
+                             front_faces_only=ornament_front_faces_only, separate_gold=ornament_separate_gold)
     EDIT.recompile_material(material)
     return material
 
 
-def apply_maps(inputs, instance, name, spec, finish):
+def surface_parameters(name, spec, finish):
     maps = [('Albedo', f'T_BaiQiNative_{stem(name)}', 'color'),
             ('Mix', finish.get('mix', 'T_BaiQiNative_Mix'), 'masks'),
             ('Normals', finish.get('normal', 'T_BaiQiNative_FlatNormal'), 'normal')]
     if spec['type'] in ('masked', 'hidden'):
         maps.append(('Opacity', f'T_BaiQiAlpha_{stem(name)}', 'masks'))
+    scalars = {'Specular': finish.get('specular', .15), 'NormalStrength': finish.get('normal_strength', 0.)}
+    return maps, scalars
+
+
+def apply_maps(inputs, instance, name, spec, finish):
+    maps, scalars = surface_parameters(name, spec, finish)
     for parameter, image, kind in maps:
         expected = texture(inputs, image, kind)
         instance.set_texture_parameter_value(parameter, expected)
         assert instance.get_texture_parameter_value(parameter) == expected, (name, parameter)
-    for parameter, value in [('Specular', finish.get('specular', .15)), ('NormalStrength', finish.get('normal_strength', 0.))]:
+    for parameter, value in scalars.items():
         instance.set_scalar_parameter_value(parameter, value)
         assert abs(instance.get_scalar_parameter_value(parameter) - value) < 1e-6, (name, parameter)
 

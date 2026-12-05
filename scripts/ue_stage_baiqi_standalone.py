@@ -43,9 +43,15 @@ def local_text(key, value):
 
 
 def stage_body(prepared, mesh_path):
+    profile = prepared.get('skirt_cloth_profile', '')
+    wardrobe_fit = ''
+    if prepared.get('lower_wardrobe_clearance'):
+        wardrobe_fit = '2' if prepared.get('shoe_seam_clearance') else '1'
     if asset_library.does_asset_exist(mesh_path):
         existing = unreal.load_asset(mesh_path)
-        if asset_library.get_metadata_tag(existing, 'BaiQiSourceHash') == prepared['source_sha256']:
+        if (asset_library.get_metadata_tag(existing, 'BaiQiSourceHash') == prepared['source_sha256']
+                and asset_library.get_metadata_tag(existing, 'BaiQiSkirtClothProfile') == profile
+                and asset_library.get_metadata_tag(existing, 'BaiQiLowerWardrobeFit') == wardrobe_fit):
             return existing
         raise RuntimeError(f'Clear the stale standalone editor mesh before rebuilding {mesh_path}')
     palette = build_native_palette()
@@ -58,10 +64,15 @@ def stage_body(prepared, mesh_path):
     tool.set_mesh_physics_asset(body, unreal.load_asset(HUN + '/PA_Hun'))
     calibration = unreal.load_asset('/Game/BaiQiBridgeProbe/SK_BaiQiBridgeCalibration')
     calibration_bones = json.loads(tool.dump_ref_skeleton(calibration))
-    attach_bridge(body, bridge_steps(reference, calibration_bones, follow_grip=True), 'ABP_AdultBaiQi', FOLDER)
-    skirt_collision(body, reference, FOLDER + '/Cloth', prepared['skirt_leg_support'])
+    attach_bridge(body, bridge_steps(reference, calibration_bones, follow_grip=True), 'ABP_AdultBaiQi', FOLDER,
+                  skirt_profile=profile)
+    skirt_collision(body, reference, FOLDER + '/Cloth', prepared['skirt_leg_support'],
+                    profile, prepared.get('skirt_cloth_backstop'))
     set_baiqi_artwork_shadows(body, tool)
     asset_library.set_metadata_tag(body, 'BaiQiSourceHash', prepared['source_sha256'])
+    asset_library.set_metadata_tag(body, 'BaiQiSkirtClothProfile', profile)
+    if wardrobe_fit:
+        asset_library.set_metadata_tag(body, 'BaiQiLowerWardrobeFit', wardrobe_fit)
     save(body)
     return body
 

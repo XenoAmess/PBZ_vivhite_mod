@@ -1,0 +1,170 @@
+{
+  "export": {
+    "matching_texture_files": 160,
+    "forms": {
+      "coat_on": {
+        "changed_triangles": {
+          "BaiQi removable coat back": 68,
+          "BaiQi gold-trimmed lapels": 112
+        },
+        "mesh_uv_and_weights_match_trial": true,
+        "cloth_inputs_exact": true
+      },
+      "coat_off": {
+        "changed_triangles": {},
+        "mesh_uv_and_weights_match_trial": true,
+        "cloth_inputs_exact": true
+      }
+    }
+  },
+  "contacts": {
+    "30": {
+      "side_final_128": {
+        "samples_in_each_form": 18,
+        "skin_and_stocking_match_127": true
+      },
+      "side_recovery_128": {
+        "samples_in_each_form": 10,
+        "skin_and_stocking_match_127": true
+      }
+    },
+    "60": {
+      "side_final_128": {
+        "samples_in_each_form": 18,
+        "skin_and_stocking_match_127": true
+      },
+      "side_recovery_128": {
+        "samples_in_each_form": 10,
+        "skin_and_stocking_match_127": true
+      }
+    },
+    "120": {
+      "side_final_128": {
+        "samples_in_each_form": 18,
+        "skin_and_stocking_match_127": true
+      },
+      "side_recovery_128": {
+        "samples_in_each_form": 10,
+        "skin_and_stocking_match_127": true
+      }
+    }
+  },
+  "captures": {
+    "engine_candidate_126": 400,
+    "engine_candidate_126_mask": 400,
+    "engine_candidate_126_rom": 720,
+    "engine_candidate_126_stress_30": 60,
+    "engine_candidate_126_stress_30_mask": 60,
+    "engine_candidate_126_stress_120": 60,
+    "engine_candidate_126_stress_120_mask": 60,
+    "engine_candidate_126_recovery_120": 80,
+    "engine_candidate_126_recovery_120_mask": 80
+  },
+  "head_frames_with_exact_rgb": 82,
+  "recovery_120_hz": {
+    "deep_front.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "deep_oblique.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "deep_other_side.png": {
+      "old_exposed": 10,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "deep_rear.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "deep_side.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "early_release_front.png": {
+      "old_exposed": 1,
+      "current_exposed": 1,
+      "largest_added": 0
+    },
+    "early_release_oblique.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "early_release_other_side.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "early_release_rear.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "early_release_side.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "peak_hold_front.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "peak_hold_oblique.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "peak_hold_other_side.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "peak_hold_rear.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "peak_hold_side.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "settled_front.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "settled_oblique.png": {
+      "old_exposed": 77,
+      "current_exposed": 77,
+      "largest_added": 0
+    },
+    "settled_other_side.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "settled_rear.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    },
+    "settled_side.png": {
+      "old_exposed": 0,
+      "current_exposed": 0,
+      "largest_added": 0
+    }
+  },
+  "dense_native_motion": {
+    "matched_views_per_version": 140,
+    "largest_added": 0
+  }
+}

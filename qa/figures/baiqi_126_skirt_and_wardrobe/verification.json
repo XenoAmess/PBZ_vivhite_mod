@@ -1,0 +1,1143 @@
+{
+  "geometry": {
+    "approved_map_hashes_match": 160,
+    "forms": {
+      "coat_on": {
+        "changed_material_sections": [
+          "BaiQi blue shoe cloth",
+          "BaiQi charcoal stocking cloth",
+          "BaiQi gold shoe trim",
+          "BaiQi navy wrap and source lacing",
+          "BaiQi navy wrap back",
+          "BaiQi white toe caps",
+          "F00_001_01_Body_00_SKIN"
+        ],
+        "skirt_shell_and_weights_exact": true,
+        "footwear_matches_visibility_trial": true,
+        "waist_matches_visibility_trial": true,
+        "maximum_height_of_trimmed_geometry_cm": 5.0946
+      },
+      "coat_off": {
+        "changed_material_sections": [
+          "BaiQi blue shoe cloth",
+          "BaiQi charcoal stocking cloth",
+          "BaiQi gold shoe trim",
+          "BaiQi navy wrap and source lacing",
+          "BaiQi navy wrap back",
+          "BaiQi white toe caps",
+          "F00_001_01_Body_00_SKIN"
+        ],
+        "skirt_shell_and_weights_exact": true,
+        "footwear_matches_visibility_trial": true,
+        "waist_matches_visibility_trial": true,
+        "maximum_height_of_trimmed_geometry_cm": 5.0946
+      }
+    }
+  },
+  "face_against_104": {
+    "coat_on": {
+      "face_uv_and_positions_exact": true,
+      "texture_matches": {
+        "T_BaiQiNative_9dc4d93519838e.png": true,
+        "T_BaiQiNative_FaceRelief_neutral.png": true
+      },
+      "front_lip_crop_exact": true,
+      "lip_104": {
+        "width_px": 103,
+        "line_area_px": 503,
+        "thickness_px": 4.883,
+        "raised_corner_px": 6.0
+      },
+      "lip_126": {
+        "width_px": 103,
+        "line_area_px": 503,
+        "thickness_px": 4.883,
+        "raised_corner_px": 6.0
+      }
+    },
+    "coat_off": {
+      "face_uv_and_positions_exact": true,
+      "texture_matches": {
+        "T_BaiQiNative_9dc4d93519838e.png": true,
+        "T_BaiQiNative_FaceRelief_neutral.png": true
+      },
+      "front_lip_crop_exact": true,
+      "lip_104": {
+        "width_px": 103,
+        "line_area_px": 503,
+        "thickness_px": 4.883,
+        "raised_corner_px": 6.0
+      },
+      "lip_126": {
+        "width_px": 103,
+        "line_area_px": 503,
+        "thickness_px": 4.883,
+        "raised_corner_px": 6.0
+      }
+    }
+  },
+  "cloth": {
+    "30": {
+      "coat_on": {
+        "normal_build_matches_probe": true,
+        "sweep_poses": 18,
+        "hold_return_poses": 10,
+        "skin_and_stocking_total": {
+          "125": 909,
+          "126": 670
+        },
+        "hold_body_contacts": {
+          "125": {
+            "approach": 0,
+            "deep": 88,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 86,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          },
+          "126": {
+            "approach": 0,
+            "deep": 0,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 0,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          }
+        },
+        "regular_motion_contacts": {
+          "lunge_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 25,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 159,
+              "BaiQi removable coat back": 42
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 25,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 161,
+              "BaiQi removable coat back": 36
+            }
+          },
+          "lunge_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 153,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 212,
+              "BaiQi removable coat back": 123
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 153,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 210,
+              "BaiQi removable coat back": 123
+            }
+          },
+          "lunge_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 212,
+              "BaiQi removable coat back": 43
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 208,
+              "BaiQi removable coat back": 39
+            }
+          },
+          "run_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 215,
+              "BaiQi removable coat back": 38
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 212,
+              "BaiQi removable coat back": 57
+            }
+          },
+          "run_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 231,
+              "BaiQi removable coat back": 47
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 229,
+              "BaiQi removable coat back": 58
+            }
+          },
+          "run_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 217,
+              "BaiQi removable coat back": 49
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 210,
+              "BaiQi removable coat back": 60
+            }
+          }
+        },
+        "coat_contacts": {
+          "125": {
+            "deep": 200,
+            "peak_hold": 196,
+            "settled": 42
+          },
+          "126": {
+            "deep": 278,
+            "peak_hold": 348,
+            "settled": 42
+          }
+        }
+      },
+      "coat_off": {
+        "normal_build_matches_probe": true,
+        "sweep_poses": 18,
+        "hold_return_poses": 10,
+        "skin_and_stocking_total": {
+          "125": 909,
+          "126": 670
+        },
+        "hold_body_contacts": {
+          "125": {
+            "approach": 0,
+            "deep": 88,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 86,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          },
+          "126": {
+            "approach": 0,
+            "deep": 0,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 0,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          }
+        },
+        "regular_motion_contacts": {
+          "lunge_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 25,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 25,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "lunge_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 153,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 153,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "lunge_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        }
+      }
+    },
+    "60": {
+      "coat_on": {
+        "normal_build_matches_probe": true,
+        "sweep_poses": 18,
+        "hold_return_poses": 10,
+        "skin_and_stocking_total": {
+          "125": 893,
+          "126": 630
+        },
+        "hold_body_contacts": {
+          "125": {
+            "approach": 0,
+            "deep": 84,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 86,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          },
+          "126": {
+            "approach": 0,
+            "deep": 0,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 0,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          }
+        },
+        "regular_motion_contacts": {
+          "lunge_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 25,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 164,
+              "BaiQi removable coat back": 118
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 25,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 160,
+              "BaiQi removable coat back": 52
+            }
+          },
+          "lunge_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 154,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 229,
+              "BaiQi removable coat back": 282
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 154,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 217,
+              "BaiQi removable coat back": 146
+            }
+          },
+          "lunge_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 219,
+              "BaiQi removable coat back": 47
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 219,
+              "BaiQi removable coat back": 52
+            }
+          },
+          "run_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 222,
+              "BaiQi removable coat back": 42
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 216,
+              "BaiQi removable coat back": 63
+            }
+          },
+          "run_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 244,
+              "BaiQi removable coat back": 38
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 240,
+              "BaiQi removable coat back": 60
+            }
+          },
+          "run_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 105,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 226,
+              "BaiQi removable coat back": 46
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 105,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 220,
+              "BaiQi removable coat back": 65
+            }
+          }
+        },
+        "coat_contacts": {
+          "125": {
+            "deep": 203,
+            "peak_hold": 198,
+            "settled": 46
+          },
+          "126": {
+            "deep": 339,
+            "peak_hold": 369,
+            "settled": 44
+          }
+        }
+      },
+      "coat_off": {
+        "normal_build_matches_probe": true,
+        "sweep_poses": 18,
+        "hold_return_poses": 10,
+        "skin_and_stocking_total": {
+          "125": 893,
+          "126": 630
+        },
+        "hold_body_contacts": {
+          "125": {
+            "approach": 0,
+            "deep": 84,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 86,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          },
+          "126": {
+            "approach": 0,
+            "deep": 0,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 0,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          }
+        },
+        "regular_motion_contacts": {
+          "lunge_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 25,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 25,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "lunge_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 154,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 154,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "lunge_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 105,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 105,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        }
+      }
+    },
+    "120": {
+      "coat_on": {
+        "normal_build_matches_probe": true,
+        "sweep_poses": 18,
+        "hold_return_poses": 10,
+        "skin_and_stocking_total": {
+          "125": 893,
+          "126": 634
+        },
+        "hold_body_contacts": {
+          "125": {
+            "approach": 0,
+            "deep": 85,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 82,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          },
+          "126": {
+            "approach": 0,
+            "deep": 0,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 0,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          }
+        },
+        "regular_motion_contacts": {
+          "lunge_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 29,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 164,
+              "BaiQi removable coat back": 75
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 31,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 163,
+              "BaiQi removable coat back": 78
+            }
+          },
+          "lunge_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 148,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 223,
+              "BaiQi removable coat back": 536
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 152,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 243,
+              "BaiQi removable coat back": 205
+            }
+          },
+          "lunge_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 224,
+              "BaiQi removable coat back": 65
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 220,
+              "BaiQi removable coat back": 64
+            }
+          },
+          "run_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 219,
+              "BaiQi removable coat back": 93
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 219,
+              "BaiQi removable coat back": 60
+            }
+          },
+          "run_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 236,
+              "BaiQi removable coat back": 59
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 236,
+              "BaiQi removable coat back": 63
+            }
+          },
+          "run_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 105,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 224,
+              "BaiQi removable coat back": 61
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 105,
+              "BaiQi charcoal stocking cloth": 0,
+              "BaiQi gold-trimmed lapels": 225,
+              "BaiQi removable coat back": 80
+            }
+          }
+        },
+        "coat_contacts": {
+          "125": {
+            "deep": 306,
+            "peak_hold": 327,
+            "settled": 79
+          },
+          "126": {
+            "deep": 327,
+            "peak_hold": 315,
+            "settled": 37
+          }
+        }
+      },
+      "coat_off": {
+        "normal_build_matches_probe": true,
+        "sweep_poses": 18,
+        "hold_return_poses": 10,
+        "skin_and_stocking_total": {
+          "125": 893,
+          "126": 634
+        },
+        "hold_body_contacts": {
+          "125": {
+            "approach": 0,
+            "deep": 85,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 82,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          },
+          "126": {
+            "approach": 0,
+            "deep": 0,
+            "neutral": 0,
+            "opening": 0,
+            "peak_hold": 0,
+            "release_11": 0,
+            "release_25": 0,
+            "release_50": 0,
+            "return_boundary": 0,
+            "settled": 0
+          }
+        },
+        "regular_motion_contacts": {
+          "lunge_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 29,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 31,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "lunge_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 148,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 152,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "lunge_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 138,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_025": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 108,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_050": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 100,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          },
+          "run_075": {
+            "125": {
+              "F00_001_01_Body_00_SKIN": 105,
+              "BaiQi charcoal stocking cloth": 0
+            },
+            "126": {
+              "F00_001_01_Body_00_SKIN": 105,
+              "BaiQi charcoal stocking cloth": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "visual_counts": {
+    "engine_candidate_126": 400,
+    "engine_candidate_126_mask": 400,
+    "engine_candidate_126_rom": 720,
+    "engine_candidate_126_stress_30": 60,
+    "engine_candidate_126_stress_30_mask": 60,
+    "engine_candidate_126_stress_120": 60,
+    "engine_candidate_126_stress_120_mask": 60
+  },
+  "head_frames_exact_rgb": {
+    "ue_regression": 50,
+    "ue_mouth_lit": 16,
+    "ue_mouth_albedo": 16
+  },
+  "blender_motion": {
+    "coat_on": {
+      "case_count": 33,
+      "sample_count": 197,
+      "new_flags": 0,
+      "inherited_flags": 20
+    },
+    "coat_off": {
+      "case_count": 33,
+      "sample_count": 197,
+      "new_flags": 0,
+      "inherited_flags": 20
+    }
+  },
+  "shoe_mask": {
+    "final_126": {
+      "skin_islands": 438,
+      "skin_new_in_shoe": 0,
+      "stocking_islands": 11852,
+      "stocking_new_in_shoe": 0,
+      "shoe": 9799661,
+      "stocking_to_skin": 0,
+      "stocking_to_background": 0
+    },
+    "shoe_clear_066": {
+      "skin_islands": 0,
+      "skin_new_in_shoe": 0,
+      "stocking_islands": 200,
+      "stocking_new_in_shoe": 0,
+      "shoe": 10219816,
+      "stocking_to_skin": 0,
+      "stocking_to_background": 9
+    },
+    "shoe_clear_074": {
+      "skin_islands": 0,
+      "skin_new_in_shoe": 0,
+      "stocking_islands": 200,
+      "stocking_new_in_shoe": 0,
+      "shoe": 10217529,
+      "stocking_to_skin": 0,
+      "stocking_to_background": 9
+    },
+    "shoe_clear_small": {
+      "skin_islands": 0,
+      "skin_new_in_shoe": 0,
+      "stocking_islands": 219,
+      "stocking_new_in_shoe": 0,
+      "shoe": 10184956,
+      "stocking_to_skin": 0,
+      "stocking_to_background": 9
+    }
+  },
+  "waist_mask": {
+    "final_126": {
+      "exposed_pixels": 1790,
+      "new": 0
+    },
+    "wrap_140": {
+      "exposed_pixels": 580,
+      "new": 377
+    },
+    "wrap_260": {
+      "exposed_pixels": 250,
+      "new": 737
+    },
+    "wrap_380": {
+      "exposed_pixels": 30,
+      "new": 1056
+    }
+  },
+  "peak_coat_mask": {
+    "deep_front": {
+      "final_126": {
+        "coat_to_skirt": 191,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 191,
+        "skirt_to_coat": 0
+      },
+      "rear_higher": {
+        "coat_to_skirt": 191,
+        "skirt_to_coat": 0
+      }
+    },
+    "deep_oblique": {
+      "final_126": {
+        "coat_to_skirt": 5542,
+        "skirt_to_coat": 117
+      },
+      "rear_farther": {
+        "coat_to_skirt": 3499,
+        "skirt_to_coat": 266
+      },
+      "rear_higher": {
+        "coat_to_skirt": 3497,
+        "skirt_to_coat": 267
+      }
+    },
+    "deep_other_side": {
+      "final_126": {
+        "coat_to_skirt": 5999,
+        "skirt_to_coat": 1
+      },
+      "rear_farther": {
+        "coat_to_skirt": 425,
+        "skirt_to_coat": 1723
+      },
+      "rear_higher": {
+        "coat_to_skirt": 425,
+        "skirt_to_coat": 1723
+      }
+    },
+    "deep_rear": {
+      "final_126": {
+        "coat_to_skirt": 5913,
+        "skirt_to_coat": 1
+      },
+      "rear_farther": {
+        "coat_to_skirt": 353,
+        "skirt_to_coat": 293
+      },
+      "rear_higher": {
+        "coat_to_skirt": 365,
+        "skirt_to_coat": 293
+      }
+    },
+    "deep_side": {
+      "final_126": {
+        "coat_to_skirt": 4565,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 889,
+        "skirt_to_coat": 669
+      },
+      "rear_higher": {
+        "coat_to_skirt": 892,
+        "skirt_to_coat": 669
+      }
+    },
+    "early_release_front": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 91,
+        "skirt_to_coat": 2
+      },
+      "rear_higher": {
+        "coat_to_skirt": 91,
+        "skirt_to_coat": 2
+      }
+    },
+    "early_release_oblique": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 3,
+        "skirt_to_coat": 482
+      },
+      "rear_higher": {
+        "coat_to_skirt": 3,
+        "skirt_to_coat": 483
+      }
+    },
+    "early_release_other_side": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 15,
+        "skirt_to_coat": 1137
+      },
+      "rear_higher": {
+        "coat_to_skirt": 15,
+        "skirt_to_coat": 1137
+      }
+    },
+    "early_release_rear": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 16,
+        "skirt_to_coat": 5
+      },
+      "rear_higher": {
+        "coat_to_skirt": 17,
+        "skirt_to_coat": 5
+      }
+    },
+    "early_release_side": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 2,
+        "skirt_to_coat": 392
+      },
+      "rear_higher": {
+        "coat_to_skirt": 2,
+        "skirt_to_coat": 392
+      }
+    },
+    "peak_hold_front": {
+      "final_126": {
+        "coat_to_skirt": 134,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 139,
+        "skirt_to_coat": 0
+      },
+      "rear_higher": {
+        "coat_to_skirt": 139,
+        "skirt_to_coat": 0
+      }
+    },
+    "peak_hold_oblique": {
+      "final_126": {
+        "coat_to_skirt": 6096,
+        "skirt_to_coat": 326
+      },
+      "rear_farther": {
+        "coat_to_skirt": 3926,
+        "skirt_to_coat": 307
+      },
+      "rear_higher": {
+        "coat_to_skirt": 3923,
+        "skirt_to_coat": 308
+      }
+    },
+    "peak_hold_other_side": {
+      "final_126": {
+        "coat_to_skirt": 8320,
+        "skirt_to_coat": 16
+      },
+      "rear_farther": {
+        "coat_to_skirt": 752,
+        "skirt_to_coat": 1600
+      },
+      "rear_higher": {
+        "coat_to_skirt": 759,
+        "skirt_to_coat": 1602
+      }
+    },
+    "peak_hold_rear": {
+      "final_126": {
+        "coat_to_skirt": 9815,
+        "skirt_to_coat": 24
+      },
+      "rear_farther": {
+        "coat_to_skirt": 587,
+        "skirt_to_coat": 377
+      },
+      "rear_higher": {
+        "coat_to_skirt": 600,
+        "skirt_to_coat": 379
+      }
+    },
+    "peak_hold_side": {
+      "final_126": {
+        "coat_to_skirt": 6004,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 1140,
+        "skirt_to_coat": 684
+      },
+      "rear_higher": {
+        "coat_to_skirt": 1146,
+        "skirt_to_coat": 684
+      }
+    },
+    "settled_front": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 6,
+        "skirt_to_coat": 0
+      },
+      "rear_higher": {
+        "coat_to_skirt": 6,
+        "skirt_to_coat": 0
+      }
+    },
+    "settled_oblique": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 6,
+        "skirt_to_coat": 0
+      },
+      "rear_higher": {
+        "coat_to_skirt": 6,
+        "skirt_to_coat": 0
+      }
+    },
+    "settled_other_side": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_higher": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      }
+    },
+    "settled_rear": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_higher": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      }
+    },
+    "settled_side": {
+      "final_126": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_farther": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      },
+      "rear_higher": {
+        "coat_to_skirt": 0,
+        "skirt_to_coat": 0
+      }
+    }
+  }
+}

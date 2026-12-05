@@ -15,9 +15,13 @@ parser.add_argument('--engine',default=r'E:\UE_5.7')
 parser.add_argument('--allowlist',type=Path,default=ROOT/'build/reports/editor_import.json')
 parser.add_argument('--out',type=Path,default=ROOT/'output/live2d_delta/game_candidate')
 parser.add_argument('--container-name',default='z_DeltaLive2D_P')
+parser.add_argument('--project', type=Path)
+parser.add_argument('--container-work', type=Path)
 args=parser.parse_args()
 engine=Path(args.engine)
 project=ROOT/'build/UE/ProjectPBZ/ProjectPBZ.uproject'
+if args.project is not None:
+    project = args.project.resolve(strict=True)
 cooked=project.parent/'Saved/Cooked/Windows'
 metadata=cooked/'ProjectPBZ/Metadata'
 allow=json.loads(args.allowlist.read_text(encoding='utf-8'))
@@ -49,7 +53,10 @@ for p in ['packagestore.manifest','scriptobjects.bin']:assert (metadata/p).is_fi
 out=args.out.resolve();out.mkdir(parents=True,exist_ok=True)
 name=args.container_name
 assert name.isascii() and name.replace('_','').isalnum() and name.endswith('_P'),name
-temporary=ROOT/'build/container_metadata'/name;temporary.mkdir(parents=True,exist_ok=True)
+temporary=ROOT/'build/container_metadata'/name
+if args.container_work is not None:
+    temporary = args.container_work.resolve() / name
+temporary.mkdir(parents=True, exist_ok=True)
 response=temporary/'assets_response.txt'
 response.write_text('\n'.join(f'"{p}" "{mount}" -compress' for p,mount in sorted(paths.items()))+'\n',encoding='utf-8')
 commands=temporary/'commands.txt'

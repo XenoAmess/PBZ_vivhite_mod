@@ -1,0 +1,303 @@
+{
+  "source": {
+    "identical_texture_maps": 160,
+    "forms": {
+      "coat_on": {
+        "changed_sections": {
+          "BaiQi gold-trimmed lapels": 132,
+          "BaiQi removable coat back": 68
+        },
+        "matches_selected_geometry_uv_weights": true,
+        "cloth_inputs_preserved": true
+      },
+      "coat_off": {
+        "changed_sections": {},
+        "matches_selected_geometry_uv_weights": true,
+        "cloth_inputs_preserved": true
+      }
+    }
+  },
+  "step_rates": {
+    "30": {
+      "final_coat_127": {
+        "samples_per_form": 18,
+        "both_forms_match_preceding_body_contact": true
+      },
+      "final_coat_recovery_127": {
+        "samples_per_form": 10,
+        "both_forms_match_preceding_body_contact": true
+      },
+      "held_return_skin_and_stocking_pairs": 0
+    },
+    "60": {
+      "final_coat_127": {
+        "samples_per_form": 18,
+        "both_forms_match_preceding_body_contact": true
+      },
+      "final_coat_recovery_127": {
+        "samples_per_form": 10,
+        "both_forms_match_preceding_body_contact": true
+      },
+      "held_return_skin_and_stocking_pairs": 0
+    },
+    "120": {
+      "final_coat_127": {
+        "samples_per_form": 18,
+        "both_forms_match_preceding_body_contact": true
+      },
+      "final_coat_recovery_127": {
+        "samples_per_form": 10,
+        "both_forms_match_preceding_body_contact": true
+      },
+      "held_return_skin_and_stocking_pairs": 0
+    }
+  },
+  "editor_captures": {
+    "engine_candidate_126": 400,
+    "engine_candidate_126_mask": 400,
+    "engine_candidate_126_rom": 720,
+    "engine_candidate_126_stress_30": 60,
+    "engine_candidate_126_stress_30_mask": 60,
+    "engine_candidate_126_stress_120": 60,
+    "engine_candidate_126_stress_120_mask": 60,
+    "engine_candidate_126_recovery_120": 80,
+    "engine_candidate_126_recovery_120_mask": 80
+  },
+  "face_rgb_exact_with_126": 82,
+  "face_source_against_104": {
+    "coat_on": {
+      "face_uv_and_positions_exact": true,
+      "texture_matches": {
+        "T_BaiQiNative_9dc4d93519838e.png": true,
+        "T_BaiQiNative_FaceRelief_neutral.png": true
+      },
+      "front_lip_crop_exact": true,
+      "lip_104": {
+        "width_px": 103,
+        "line_area_px": 503,
+        "thickness_px": 4.883,
+        "raised_corner_px": 6.0
+      },
+      "lip_126": {
+        "width_px": 103,
+        "line_area_px": 503,
+        "thickness_px": 4.883,
+        "raised_corner_px": 6.0
+      }
+    },
+    "coat_off": {
+      "face_uv_and_positions_exact": true,
+      "texture_matches": {
+        "T_BaiQiNative_9dc4d93519838e.png": true,
+        "T_BaiQiNative_FaceRelief_neutral.png": true
+      },
+      "front_lip_crop_exact": true,
+      "lip_104": {
+        "width_px": 103,
+        "line_area_px": 503,
+        "thickness_px": 4.883,
+        "raised_corner_px": 6.0
+      },
+      "lip_126": {
+        "width_px": 103,
+        "line_area_px": 503,
+        "thickness_px": 4.883,
+        "raised_corner_px": 6.0
+      }
+    }
+  },
+  "regular_motion_lapel": {
+    "captures": 40,
+    "largest_added_pixels": 1,
+    "total_previous": 385,
+    "total_final": 370
+  },
+  "early_release_lapel": {
+    "early_release_front.png": {
+      "original_total": 1,
+      "current_total": 1,
+      "largest_added": 0
+    },
+    "early_release_oblique.png": {
+      "original_total": 0,
+      "current_total": 0,
+      "largest_added": 0
+    },
+    "early_release_other_side.png": {
+      "original_total": 0,
+      "current_total": 0,
+      "largest_added": 0
+    },
+    "early_release_rear.png": {
+      "original_total": 0,
+      "current_total": 0,
+      "largest_added": 0
+    },
+    "early_release_side.png": {
+      "original_total": 0,
+      "current_total": 0,
+      "largest_added": 0
+    }
+  },
+  "extreme_side_outer_coat_depth_cm": 0.057,
+  "extreme_side_lapel": {
+    "deep_other_side.png": {
+      "original_total": 0,
+      "current_total": 10,
+      "largest_added": 10
+    },
+    "deep_side.png": {
+      "original_total": 0,
+      "current_total": 0,
+      "largest_added": 0
+    },
+    "peak_hold_other_side.png": {
+      "original_total": 0,
+      "current_total": 0,
+      "largest_added": 0
+    },
+    "peak_hold_side.png": {
+      "original_total": 0,
+      "current_total": 0,
+      "largest_added": 0
+    }
+  },
+  "deep_side_lapel_region_pixels": {
+    "balanced_126": 6027,
+    "final_coat_127": 2227
+  },
+  "held_120_hz_upper_skirt_pixels": {
+    "rear": {
+      "balanced_126": 15396,
+      "final_coat_127": 5036
+    },
+    "oblique": {
+      "balanced_126": 15384,
+      "final_coat_127": 11076
+    },
+    "front": {
+      "balanced_126": 0,
+      "final_coat_127": 0
+    }
+  },
+  "shoe_visibility": {
+    "final_126": {
+      "skin_islands": 0,
+      "skin_new_in_shoe": 0,
+      "stocking_islands": 219,
+      "stocking_new_in_shoe": 0,
+      "shoe": 10184956,
+      "stocking_to_skin": 0,
+      "stocking_to_background": 0
+    },
+    "shoe_seam_round": {
+      "skin_islands": 0,
+      "skin_new_in_shoe": 0,
+      "stocking_islands": 2,
+      "stocking_new_in_shoe": 0,
+      "shoe": 10189433,
+      "stocking_to_skin": 0,
+      "stocking_to_background": 4
+    }
+  },
+  "shoe_export": {
+    "coat_on": {
+      "F00_001_01_Body_00_SKIN": {
+        "removed_triangles": 38,
+        "maximum_height_cm": 5.6137
+      },
+      "BaiQi charcoal stocking cloth": {
+        "removed_triangles": 22,
+        "maximum_height_cm": 5.2923
+      }
+    },
+    "coat_off": {
+      "F00_001_01_Body_00_SKIN": {
+        "removed_triangles": 38,
+        "maximum_height_cm": 5.6137
+      },
+      "BaiQi charcoal stocking cloth": {
+        "removed_triangles": 22,
+        "maximum_height_cm": 5.2923
+      }
+    }
+  },
+  "dense_motion": {
+    "captures_per_version": 130,
+    "largest_added": 66,
+    "checked_lapel_repairs": {
+      "run_031_side.png": {
+        "original_total": 0,
+        "current_total": 0,
+        "largest_added": 0
+      },
+      "run_081_other_side.png": {
+        "original_total": 0,
+        "current_total": 0,
+        "largest_added": 0
+      },
+      "lunge_038_front.png": {
+        "original_total": 2,
+        "current_total": 2,
+        "largest_added": 0
+      },
+      "lunge_038_side.png": {
+        "original_total": 0,
+        "current_total": 0,
+        "largest_added": 0
+      },
+      "lunge_038_oblique.png": {
+        "original_total": 0,
+        "current_total": 0,
+        "largest_added": 0
+      },
+      "lunge_050_front.png": {
+        "original_total": 0,
+        "current_total": 0,
+        "largest_added": 0
+      },
+      "lunge_050_side.png": {
+        "original_total": 1,
+        "current_total": 1,
+        "largest_added": 0
+      },
+      "lunge_050_oblique.png": {
+        "original_total": 191,
+        "current_total": 192,
+        "largest_added": 1
+      }
+    },
+    "worst": {
+      "lunge_044_oblique.png": {
+        "original_total": 116,
+        "current_total": 183,
+        "largest_added": 66
+      },
+      "lunge_062_oblique.png": {
+        "original_total": 215,
+        "current_total": 294,
+        "largest_added": 57
+      },
+      "lunge_069_oblique.png": {
+        "original_total": 0,
+        "current_total": 42,
+        "largest_added": 42
+      },
+      "lunge_012_oblique.png": {
+        "original_total": 17,
+        "current_total": 57,
+        "largest_added": 40
+      },
+      "lunge_056_oblique.png": {
+        "original_total": 198,
+        "current_total": 201,
+        "largest_added": 5
+      },
+      "lunge_044_front.png": {
+        "original_total": 1,
+        "current_total": 3,
+        "largest_added": 3
+      }
+    }
+  }
+}

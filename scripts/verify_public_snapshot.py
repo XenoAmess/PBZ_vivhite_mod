@@ -1,5 +1,5 @@
 """Verify the declared publication files without exposing private contents."""
-import hashlib,json,re,zipfile
+import argparse,hashlib,json,re,zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];manifest=json.loads((ROOT/'repro/manifest.json').read_text(encoding='utf-8'));private=ROOT/'tools/_private/aes.txt';known=[]
 if private.is_file():
@@ -14,3 +14,12 @@ for row in manifest['files']:
         with zipfile.ZipFile(path) as z:
             for name in z.namelist():assert clean(z.read(name)),'Private content in archive '+row['path']
 print('PUBLIC_SNAPSHOT_VERIFIED',len(manifest['files']),'files; hashes, file limits and private content checked')
+parser=argparse.ArgumentParser();parser.add_argument('--archive',action='append',default=[]);args=parser.parse_args()
+for name in args.archive:
+    path=(ROOT/name).resolve();assert path.is_relative_to(ROOT)
+    with zipfile.ZipFile(path) as z:
+        assert z.testzip() is None
+        for member in z.namelist():
+            assert '_private' not in member.replace('\\','/').split('/'), 'Private path in release archive'
+            assert clean(z.read(member)), 'Private content in release archive'
+    print('RELEASE_ARCHIVE_CLEAN',path.name,path.stat().st_size,hashlib.sha256(path.read_bytes()).hexdigest())

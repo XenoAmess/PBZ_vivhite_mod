@@ -2,7 +2,7 @@
 
 《影之刃零》成年魂替换模型的制作工作区，以及可长期维护的人物 ROM（关节活动范围）测试与离线验收工具。
 
-**103 是当前离线模型候选，两种形态已复核。已实机验证的安装版本为 054 独立外观与 054.1 伊芙战斗语音。** [103 模型和复现输入](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-model-103) [054.1 发行](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-054-eve-combat)
+**当前公开发行版为白绮 4240。** Windows Mod 和可编辑 3D 模型提供独立下载。4240 已通过离线动作、材质、几何与 Windows 容器校验，目标 Steam 构建的实机画面和帧时仍待验收。 [Windows Mod](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-mod-4240) [3D 模型](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-model-4240) [4240 交接](docs/BaiQi_4240_Handover.md)
 
 本阶段只处理用户提供的白绮（`Delta.zip`）Live2D 角色；另一份全身图属于独立角色，不混用。仓库保存用户提供的模型、烘焙包、完整 Blender 工程，以及复现所需的选定游戏骨架、网格与动作。密钥、登录凭据和其他机密信息排除。
 
@@ -11,6 +11,7 @@
 ## 测试与维护
 
 - [白绮项目交接手册](docs/BaiQi_Handover.md)
+- [4240 发行、回退与维护交接](docs/BaiQi_4240_Handover.md)
 - [白绮制作与验收经验](docs/BaiQi_Production_Notes.md)
 - [模型版本存档](repro/baiqi_model_versions.md)
 - [验收流程与维护规则](qa/MAINTENANCE.md)

@@ -30,6 +30,9 @@ def import_motion(row, mesh, folder):
         options.set_editor_property(key, value)
     info = options.get_editor_property('anim_sequence_import_data')
     info.set_editor_property('use_default_sample_rate', False)
+    if sample_rate := row.get('animation_sample_rate'):
+        info.set_editor_property('custom_sample_rate', sample_rate)
+        info.set_editor_property('snap_to_closest_frame_boundary', True)
     task = unreal.AssetImportTask()
     task.filename = row['file']
     task.destination_path = folder

@@ -1,0 +1,32 @@
+{
+  "character": "白绮",
+  "model_sha256": "ebd4ddcc1b43837433eb66abff4a267ed493dc7b209e4622af2bd0fcc8d38dc2",
+  "status": "failed_visual_review_incomplete_ROM_review",
+  "game_runtime_allowed": false,
+  "shape_sections": {
+    "head": "Crown junction and front/rear hair continuity need repair.",
+    "neck_shoulders": "Coat armhole gaps and the old side panel shelf remain visible.",
+    "torso": "Side and rear coat panels are not continuous; blouse waist gap is unintended.",
+    "upper_arm_left": "Overlapping shoulder cap and sleeve boundaries.",
+    "upper_arm_right": "Overlapping shoulder cap and sleeve boundaries.",
+    "elbow_left": "Sleeve cut leaves a jagged cuff intersection.",
+    "elbow_right": "Sleeve cut leaves a jagged cuff intersection.",
+    "hand_left": "Wrist band fit and the fist macro need separate review.",
+    "hand_right": "Wrist band fit and the fist macro need separate review.",
+    "pelvis": "Skirt hem and projected trim have discontinuities.",
+    "legs": "Faceting and a stepped stocking material transition remain.",
+    "knees": "Surface faceting remains in the stocking appearance.",
+    "feet": "Closed boot silhouette, ankle fit and neutral sole contact checked in all six views; motion is a separate gate."
+  },
+  "shape_passes": ["feet"],
+  "reviewed_rom_cases": {
+    "arms_abduction": "Raised-arm views expose the sleeve/body junction; failed.",
+    "hips_forward": "Cloth follows native skirt chains, but hem continuity is not accepted.",
+    "squat": "Body and clothes move together; skirt hem and cuff issues remain."
+  },
+  "limits": [
+    "All 172 shape and 1092 ROM images exist, but unreviewed ROM cases remain pending.",
+    "Numerical checks and native binding passed; this does not grant appearance acceptance.",
+    "The corrected finger flexion axis is used in 019; the 009 finger images used the reversed axis."
+  ]
+}

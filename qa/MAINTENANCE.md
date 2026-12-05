@@ -41,7 +41,7 @@ Unreal 离线预览使用 `scripts/ue_render_baiqi_offline_preview.py`，设 `PB
 
 ## 6000D 统一服务调用
 
-`scripts/run_baiqi_remote_review.py` 默认采用 `auto`。它检查网关是否接单，打包两套模型、动作供体及报告、CC0 对照和本次选中的游戏动作，再通过 `/v1/render/assets` 和 `/v1/render/jobs` 提交。节点固定使用验收脚本 `fb7e7cf`、Blender 5.3.0 和 EEVEE。客户端按结果 ZIP 哈希、逐文件哈希、输入模型哈希、动作套组哈希和图数核对回包。[统一模型服务协议](https://github.com/XenoAmess/local-model-operations/blob/main/deployments/video-generation/docs/unified-model-service.md#blender-白绮动作验收)
+`scripts/run_baiqi_remote_review.py` 默认采用 `auto`。它检查网关是否接单，打包两套模型、动作供体及报告、CC0 对照和本次选中的游戏动作，再用 `PUT /v1/render/assets/{sha256}` 上传。正式作业通过 `POST /v1/async/images/generations` 提交给 Bifrost，模型名为 `blender-review`。节点固定使用验收脚本 `fb7e7cf`、Blender 5.3.0 和 EEVEE。客户端按结果 ZIP 哈希、逐文件哈希、输入模型哈希、动作套组哈希和图数核对回包。 [统一模型服务协议](https://github.com/XenoAmess/local-model-operations/blob/main/deployments/video-generation/docs/unified-model-service.md#提交并计入-bifrost)
 
 ```powershell
 py -3 scripts/run_baiqi_remote_review.py --models output/live2d_delta/baiqi_094_crown_profile --out artifacts/remote_review_094
@@ -49,9 +49,11 @@ py -3 scripts/run_baiqi_remote_review.py --models output/live2d_delta/baiqi_094_
 
 `--models` 指向含 `BaiQi_CC0_coat_on.blend` 和 `BaiQi_CC0_coat_off.blend` 的目录。`--form`、`--case`、`--view`、`--sample-index` 可重复指定。默认跑两种形态、三组动作、三个采样、两个视角，分别输出灰模与贴图。默认每图 1280×1280、32 样本，共 72 张。服务每次最多接收 512 张图。需要自定义供体和对照时使用 `--donor` 与 `--cc0-control`。
 
-远端拒绝连接、维护、任务失败、结果校验失败、排队超过 60 秒或 120 秒无进展时，自动退回本机 Blender 执行同一动作和渲染参数。等待上限可用 `--queue-timeout` 和 `--stall-timeout` 调整，超时会尝试取消该次提交的任务。`--mode local` 直接本地执行，`--mode remote` 用于单测远端并保留错误。服务地址可通过 `PBZ_RENDER_SERVICE_URL` 或 `--service-url` 设置，局域网默认 `http://192.168.1.11:8080`。如服务启用认证，用环境变量 `PBZ_RENDER_SERVICE_TOKEN` 传入。可用 `--blender` 或 `PBZ_BLENDER_EXE` 指定本机 Blender。
+远端连接失败、维护、任务失败、结果校验失败或查询超时时，`auto` 会退回本机 Blender 执行同一组动作。`--queue-timeout` 控制 Bifrost 的待处理状态可等待多久，默认 60 秒。`--stall-timeout` 控制状态查询连续失败的等待时间，默认 120 秒。网关处理状态也可能包含底层排队时间，总等待上限为 `--queue-timeout` 加 `--timeout` 再加 30 秒。退出等待时，已受理的远端作业继续运行。取消需要确定该作业的底层 `render_…` ID，可通过 `DELETE /v1/render/jobs/{render_id}` 执行。 [渲染管理接口](https://github.com/XenoAmess/local-model-operations/blob/main/deployments/video-generation/docs/unified-model-service.md#渲染管理和直连兼容)
 
-两条路径都把图片和动作报告写入输出目录下的 `result/`。`run.json` 记录执行端、耗时及回退原因。远端还保留经校验的原始 `result.zip` 和其中的 `manifest.json`。整套动作接触度量、面部专用近景及 Unreal 读回继续用各自的本机验收入口。
+`--mode local` 直接本地执行，`--mode remote` 用于单测远端并保留错误。服务地址可通过 `PBZ_RENDER_SERVICE_URL` 或 `--service-url` 设置，局域网默认 `http://192.168.1.11:8080`。如服务启用认证，用环境变量 `PBZ_RENDER_SERVICE_TOKEN` 传入。可用 `--blender` 或 `PBZ_BLENDER_EXE` 指定本机 Blender。
+
+远端的 `bifrost_submission.json` 在收到 202 后保存异步 `id` 和费用日志的 `request_id`。远端中断且还未产出 `result/` 时，用同一输出目录和参数重跑会继续查询已有作业。完成后保存 PNG URL 中的 `render_…` ID，并用它下载和校验 `result.zip`。两条路径都把图片和动作报告写到 `result/`。`run.json` 记录执行端、耗时及回退原因，远端完成时也记录两种作业 ID 和 `request_id`。整套动作接触度量、面部近景及 Unreal 读回继续走本机验收入口。 [费用对账说明](https://github.com/XenoAmess/local-model-operations/blob/main/deployments/video-generation/docs/unified-model-service.md#下载和对账)
 
 2026-11-25 联调分别用真实 6000D 和故意断连后的本机回退运行默认批次。两端各回收 72 张 PNG，两个形态各有 3 组动作和 15 个姿态，逐项动作报告一致。6000D 渲染流程约 28.5 秒，本机约 29.3 秒，队列与文件传输时间另计。
 

@@ -12,11 +12,12 @@ class ContractTests(unittest.TestCase):
         ops={c['operator'] for c in load(ROOT/'qa/suites/humanoid_v1.json')['cases']}
         self.assertTrue({'neck','abduction','forward','elbow','twist','shrug','wrist','fingers','reach','spine','hip','knee','ankle','toes','squat'}<=ops)
     def fixture(self):
-        m={'coverage_complete':True,'numerical_checks_passed':True,'rig_preflight':{'status':'passed'},'input_hashes':{'model':'a','suite':'b'},'case_ids':['neck']}
-        r={'input_hashes':dict(m['input_hashes']),'neutral_shape':'pass','cases':[{'id':'neck','status':'pass'}],'open_defects':[]}
+        ids=[c['id'] for c in load(ROOT/'qa/suites/humanoid_v1.json')['cases']]
+        m={'coverage_complete':True,'numerical_checks_passed':True,'rig_preflight':{'status':'passed'},'input_hashes':{'model':'a','suite':'b'},'case_ids':ids}
+        r={'input_hashes':dict(m['input_hashes']),'neutral_shape':'pass','cases':[{'id':name,'status':'pass'} for name in ids],'open_defects':[]}
         r['shape_check']={'coverage_complete':True,'model_sha256':'a','sections':[{'id':s['id'],'status':'pass'} for s in json.loads((ROOT/'qa/shape_audit_v1.json').read_text(encoding='utf-8'))['sections']],'open_defects':[]}
-        source=json.loads((ROOT/'characters/baiqi/components.json').read_text(encoding='utf-8'))
-        r['identity_check']={'character':'白绮','model_sha256':'a','open_defects':[],**{field:[{'id':p['id'],'status':'pass','target_objects':['mock_object'],'verification_images':['mock.png']} for p in source.get(field,[])] for field in ['components','variants','unparented_drawables']}}
+        source=json.loads((ROOT/'characters/baiqi/source_contract_v2.json').read_text(encoding='utf-8'))
+        r['identity_check']={'character':'白绮','model_sha256':'a','open_defects':[],**{field:[{'id':p['id'],'status':'pass','target_objects':['mock_object'],'verification_images':['mock.png']} for p in source.get(field,[])] for field in ['components','variants','unparented_drawables','drawables']}}
         return m,r
     def test_numeric_pass_does_not_allow_pending_visual_review(self):
         m,r=self.fixture();r['neutral_shape']='pending'
@@ -32,6 +33,15 @@ class ContractTests(unittest.TestCase):
         self.assertFalse(acceptance(m,r)['game_runtime_allowed'])
     def test_complete_review_can_pass(self):
         m,r=self.fixture();self.assertTrue(acceptance(m,r)['game_runtime_allowed'])
+    def test_self_declared_partial_suite_is_rejected(self):
+        m,r=self.fixture();m['case_ids']=m['case_ids'][:1];r['cases']=r['cases'][:1]
+        self.assertFalse(acceptance(m,r)['game_runtime_allowed'])
+    def test_duplicate_case_review_is_rejected(self):
+        m,r=self.fixture();r['cases'].append(dict(r['cases'][0]))
+        self.assertFalse(acceptance(m,r)['game_runtime_allowed'])
+    def test_missing_multiply_overlay_is_rejected(self):
+        m,r=self.fixture();r['identity_check']['drawables']=[d for d in r['identity_check']['drawables'] if d['id']!='ArtMesh53']
+        self.assertFalse(acceptance(m,r)['game_runtime_allowed'])
     def test_missing_body_part_is_rejected(self):
         m,r=self.fixture();r['shape_check']['sections']=[s for s in r['shape_check']['sections'] if s['id']!='feet']
         self.assertFalse(acceptance(m,r)['game_runtime_allowed'])

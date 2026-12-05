@@ -2,7 +2,7 @@
 import hashlib,json
 from PIL import Image
 from baiqi_source_raster import SourceRaster,ROOT
-r=SourceRaster(2800,4400);out=ROOT/'artifacts/baiqi_component_audit/variant_atlases';out.mkdir(exist_ok=True)
+r=SourceRaster(2800,4400);out=ROOT/'artifacts/baiqi_component_audit/variant_atlases_v2';out.mkdir(exist_ok=True)
 parts={p['id']:p for p in r.source['parts']}
 def desc(name):
     result={name}
@@ -16,7 +16,7 @@ face_shadows={d['id'] for d in r.source['drawables'] if d['part']=='Fhair' and '
 for index,state in enumerate(states):
     r.set_state(state)
     for name,selected in groups.items():
-        image=Image.fromarray(r.render(selected,include_drawables=face_shadows if name=='face' else None,exclude_drawables=face_shadows if name=='hair_front' else None)).crop((960,600,1840,1400));atlases[name].paste(image,((index%6)*880,(index//6)*800))
+        image=Image.fromarray(r.render(selected,include_drawables=face_shadows|{'ArtMesh53'} if name=='face' else None,exclude_drawables=face_shadows if name=='hair_front' else None)).crop((960,600,1840,1400));atlases[name].paste(image,((index%6)*880,(index//6)*800))
     rows.append({'index':index,'id':state['id'],'role':'original preset' if index in range(1,26) else 'default' if index==0 else 'derived combination'})
     print('BAIQI_STATE_BAKED',index,state['id'],flush=True)
 images=[]

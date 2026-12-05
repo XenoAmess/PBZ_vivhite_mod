@@ -1,0 +1,148 @@
+{
+  "steam_build": "26367565",
+  "loader": {
+    "status": "candidate_loaded",
+    "private_profile": true,
+    "material_count": 45,
+    "mesh": "/HuaShira/Mods/BaiQi054/Standalone/SK_BaiQi.SK_BaiQi",
+    "material_slots": [
+      "BaiQi invisible driver section 00",
+      "BaiQi invisible driver section 01",
+      "BaiQi invisible driver section 02",
+      "BaiQi invisible driver section 03",
+      "BaiQi invisible driver section 04",
+      "BaiQi invisible driver section 05",
+      "BaiQi invisible driver section 06",
+      "BaiQi invisible driver section 07",
+      "BaiQi invisible driver section 08",
+      "BaiQi invisible driver section 09",
+      "BaiQi invisible driver section 10",
+      "BaiQi invisible driver section 11",
+      "BaiQi invisible driver section 12",
+      "BaiQi invisible driver section 13",
+      "BaiQi invisible driver section 14",
+      "BaiQi invisible driver section 15",
+      "BaiQi invisible driver section 16",
+      "BaiQi invisible driver section 17",
+      "F00_001_01_Body_00_SKIN",
+      "BaiQi blouse and collar artwork",
+      "BaiQi off-white blouse back",
+      "BaiQi navy wrap and source lacing",
+      "BaiQi navy wrap back",
+      "BaiQi pleated skirt artwork",
+      "BaiQi charcoal stocking cloth",
+      "BaiQi blue shoe cloth",
+      "BaiQi white toe caps",
+      "BaiQi gold shoe trim",
+      "BaiQi charcoal coat back",
+      "BaiQi neck junction shading",
+      "BaiQi original face appearance",
+      "BaiQi round gold glasses appearance",
+      "BaiQi side hair source color",
+      "BaiQi gold_001",
+      "BaiQi gold",
+      "BaiQi crown source color",
+      "BaiQi bob front appearance",
+      "BaiQi black gold headdress appearance",
+      "BaiQi black and gold bow artwork",
+      "BaiQi blouse edge binding",
+      "BaiQi gold-trimmed lapels",
+      "BaiQi removable coat back",
+      "BaiQi white sleeve cuffs",
+      "BaiQi gold cuff edging",
+      "BaiQi invisible driver section cloth shell"
+    ],
+    "skin_materials": [
+      "/HuaShira/Mods/BaiQi054/Shared/Native/Materials/MI_BaiQi_91b65b1c08c340.MI_BaiQi_91b65b1c08c340",
+      "/HuaShira/Mods/BaiQi054/Shared/Native/Materials/MI_BaiQi_600ffca10dcd32.MI_BaiQi_600ffca10dcd32",
+      "/HuaShira/Mods/BaiQi054/Shared/Native/Materials/MI_BaiQi_9dc4d93519838e.MI_BaiQi_9dc4d93519838e"
+    ]
+  },
+  "cooked_maps": {
+    "body": {
+      "source_hash_matches_127": "23150adcbfb7964d4baff5ce7525a59747e6f4caea2d8de2ebf693d66a3a780d",
+      "pixels_different_from_103_cooked": 5204,
+      "max_channel_difference_from_103": 33,
+      "mean_rgb_delta_from_103": [
+        -0.004,
+        -0.012,
+        -0.015
+      ],
+      "decoded_size": [
+        2048,
+        2048
+      ],
+      "parent": "/Game/PBZContent/Characters/Hero/Hun_New_V2b/Material/MI_ZeroHun_Cloth_02_b.0",
+      "albedo": "/HuaShira/Mods/BaiQi054/Shared/Native/Textures/T_BaiQiNative_91b65b1c08c340.0"
+    },
+    "neck": {
+      "source_hash_matches_127": "dd6306a5f9f340ba73245a81b9e5b63c24106df2cfc6316e9746ef31c47d562a",
+      "pixels_different_from_103_cooked": 14934,
+      "max_channel_difference_from_103": 9,
+      "mean_rgb_delta_from_103": [
+        -0.36,
+        -0.54,
+        -0.57
+      ],
+      "decoded_size": [
+        128,
+        1024
+      ],
+      "parent": "/Game/PBZContent/Characters/Hero/Hun_New_V2b/Material/MI_ZeroHun_Cloth_02_b.0",
+      "albedo": "/HuaShira/Mods/BaiQi054/Shared/Native/Textures/T_BaiQiNative_600ffca10dcd32.0"
+    },
+    "face": {
+      "source_hash_matches_127": "2983440e9c8d743c5639a41798367de712b2e534a6cf5be6748343c9f0857f6b",
+      "pixels_different_from_103_cooked": 0,
+      "max_channel_difference_from_103": 0,
+      "mean_rgb_delta_from_103": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decoded_size": [
+        1024,
+        1024
+      ],
+      "parent": "/Game/PBZContent/Characters/Hero/Hun_New_V2b/Material/MI_ZeroHun_Cloth_02_b.0",
+      "albedo": "/HuaShira/Mods/BaiQi054/Shared/Native/Textures/T_BaiQiNative_9dc4d93519838e.0"
+    }
+  },
+  "cheek_patch": {
+    "xyxy": [
+      879,
+      721,
+      887,
+      727
+    ],
+    "median_rgb_103_shaded": [
+      220.0,
+      178.0,
+      161.0
+    ],
+    "median_rgb_128_shaded": [
+      225.0,
+      186.5,
+      171.0
+    ],
+    "median_rgb_128_base_color": [
+      244.0,
+      203.0,
+      181.0
+    ]
+  },
+  "capture_conditions": {
+    "checkpoint": "Fujizhilin",
+    "horizontal_mouse_delta": 880,
+    "viewport": [
+      2560,
+      1440
+    ],
+    "both_forms_shown_in_game": true
+  },
+  "installation_after_review": {
+    "original_installation_sha256_verified": 9,
+    "original_save_files_sha256_verified": 27,
+    "temporary_probe_removed": true
+  }
+}

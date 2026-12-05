@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "suite_id": "baiqi_motion_acceptance",
+  "version": "1.2.0",
+  "rom_suite": "qa/suites/humanoid_v1_1.json",
+  "native_actions": ["Hun_Unarmed_Idle_Loop", "Hun_Unarmed_Run_Fwd_Loop", "Hun_BaiShanDual_Attack_A"],
+  "native_combat": {
+    "catalog": "qa/suites/baiqi_hun_combat_v1.json",
+    "scope": "Steam 26367565 的成年魂、少年魂战斗及共享动作",
+    "forms": ["coat_on", "coat_off"]
+  },
+  "forms": ["coat_on", "coat_off"],
+  "external_actions": [
+    {
+      "id": "gokuraku_jodo_yurie",
+      "title": "极乐净土 · yurie 长版",
+      "motion": "yurie",
+      "required": true,
+      "source_fps": 30,
+      "frame_range": [0, 6542],
+      "sample_frames": [0, 216, 540, 870, 1368, 1704, 1800, 2286, 2874, 3390, 4035, 4857, 5475, 6040, 6542],
+      "views": ["front", "oblique", "back"],
+      "checks": ["脚部支撑与交叉步", "手臂举过头顶及交叉", "手腕和手指", "裙摆与大腿遮挡", "袖口和腋下", "发丝、镜框和脸部", "104 肤色和闭口嘴型"]
+    },
+    {
+      "id": "gokuraku_jodo_onzo",
+      "title": "极乐净土 · おんぞ 短版",
+      "motion": "onzo",
+      "required": false,
+      "source_fps": 30,
+      "frame_range": [0, 643],
+      "sample_frames": [0, 72, 154, 246, 330, 411, 509, 582, 643],
+      "views": ["front", "oblique", "back"],
+      "checks": ["脚步与手臂重定向", "裙摆与袖口遮挡"]
+    }
+  ]
+}

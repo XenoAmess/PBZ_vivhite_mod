@@ -17,9 +17,11 @@ def acceptance(manifest,review):
     if manifest.get('rig_preflight',{}).get('status')!='passed':reasons.append('native rig binding preflight missing or failed')
     if review.get('input_hashes')!=manifest.get('input_hashes'):reasons.append('review belongs to a different input')
     if review.get('neutral_shape')!='pass':reasons.append('neutral anatomy not accepted')
-    expected=set(manifest.get('case_ids',[]))
+    expected={c['id'] for c in load(Path(__file__).parent/'suites/humanoid_v1_1.json')['cases']}
+    declared=manifest.get('case_ids',[])
+    if len(declared)!=len(set(declared)) or set(declared)!=expected:reasons.append('ROM manifest does not cover the maintained full suite')
     actual={r['id']:r.get('status') for r in review.get('cases',[])}
-    if not expected or set(actual)!=expected or any(v!='pass' for v in actual.values()):reasons.append('case review incomplete or failed')
+    if len(actual)!=len(review.get('cases',[])) or set(actual)!=expected or any(v!='pass' for v in actual.values()):reasons.append('case review incomplete or failed')
     if review.get('open_defects'):reasons.append('unresolved defects')
     shape=review.get('shape_check',{})
     required={s['id'] for s in json.loads((Path(__file__).parent/'shape_audit_v1.json').read_text(encoding='utf-8'))['sections']}

@@ -10,6 +10,7 @@ for section in ['full_body']+r['sections']:
     entries=[i for i in r['images'] if i['section']==section]
     groups=[[i for i in entries if i['pass']==kind] for kind in ['clay','textured']] if section=='full_body' else [entries]
     for entries in groups:
+        if not entries:continue
         ncols=4 if section=='full_body' else 3;tile=480 if section=='full_body' else 512
         rows=(len(entries)+ncols-1)//ncols;sheet=Image.new('RGB',(ncols*tile,rows*(tile+36)+48),(28,31,37));d=ImageDraw.Draw(sheet);d.text((16,8),section+' | actual mesh | pending review',font=font,fill='white')
         for index,item in enumerate(entries):

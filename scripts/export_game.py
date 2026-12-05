@@ -15,7 +15,8 @@ assert out.is_relative_to((ROOT/'artifacts/extracted').resolve()), 'Output must 
 out.mkdir(parents=True,exist_ok=True)
 env=os.environ.copy()
 env['PBZX_AES']=(ROOT/'tools/_private/aes.txt').read_text().strip()
-args=[str(ROOT/'tools/PbzExport/PbzExport.exe'),
+exporter = os.environ.get('PBZX_EXPORTER', str(ROOT/'tools/PbzExport/PbzExport.exe'))
+args=[exporter,
       r'Z:\SteamLibrary\steamapps\common\PBZ\ProjectPBZ\Content\Paks',
       str(ROOT/'tools/Mappings.usmap'),str(ROOT/'tools/oo2core_9_win64.dll'),
       str(out),*sys.argv[2:]]

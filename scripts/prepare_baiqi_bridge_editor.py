@@ -5,6 +5,20 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'build/UE/ProjectPBZ/Plugins/PBZModTools/Source/PBZModTools'
+CAPSULE_BRANCH = '''\t\t\telse
+\t\t\t{
+\t\t\t\tFKSphylElem E(B->GetNumberField(TEXT("radius")), B->GetNumberField(TEXT("length")));'''
+TAPERED_CAPSULE_BRANCH = '''\t\t\telse if (Type == TEXT("one_sided_tapered_capsule"))
+\t\t\t{
+\t\t\t\tFKTaperedCapsuleElem Capsule(B->GetNumberField(TEXT("distal_radius")),
+\t\t\t\t\tB->GetNumberField(TEXT("proximal_radius")), B->GetNumberField(TEXT("length")));
+\t\t\t\tCapsule.Center = Center;
+\t\t\t\tCapsule.Rotation = Rotator;
+\t\t\t\tCapsule.bOneSidedCollision = true;
+\t\t\t\tSetup->AggGeom.TaperedCapsuleElems.Add(Capsule);
+\t\t\t\tSetup->bConsiderForBounds = false;
+\t\t\t}
+'''
 
 
 def main():
@@ -38,6 +52,9 @@ def main():
         source = source.replace('Cached.ParentLayerIndexRemap = {0, 1};',
                                 'Cached.ParentLayerIndexRemap = {0, bHair ? INDEX_NONE : 1};')
     assert 'const bool bBaiQi' in source
+    if TAPERED_CAPSULE_BRANCH not in source:
+        assert source.count(CAPSULE_BRANCH) == 1
+        source = source.replace(CAPSULE_BRANCH, TAPERED_CAPSULE_BRANCH + CAPSULE_BRANCH)
     body.write_text(source, encoding='utf-8')
     shutil.copyfile(ROOT / 'scripts/baiqi_bridge_animgraph.inl', private / 'baiqi_bridge_animgraph.inl')
 

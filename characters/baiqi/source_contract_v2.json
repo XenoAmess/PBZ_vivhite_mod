@@ -1,0 +1,2623 @@
+{
+  "schema_version": 2,
+  "character": "白绮",
+  "source_moc_sha256": "abc3580488c3a992ad8db2961707fa18e5bb26ed7d9e7454d774487367f44a74",
+  "components": [
+    {
+      "id": "Part40",
+      "source_name": "11.psd"
+    },
+    {
+      "id": "Machine",
+      "source_name": "Machine"
+    },
+    {
+      "id": "Head",
+      "source_name": "Head"
+    },
+    {
+      "id": "Shirt",
+      "source_name": "Shirt"
+    },
+    {
+      "id": "Neck",
+      "source_name": "Neck"
+    },
+    {
+      "id": "Coat",
+      "source_name": "Coat"
+    },
+    {
+      "id": "Part29",
+      "source_name": "Girdle waist"
+    },
+    {
+      "id": "Body",
+      "source_name": "Body"
+    },
+    {
+      "id": "Skirt",
+      "source_name": "Skirt"
+    },
+    {
+      "id": "Bhair",
+      "source_name": "Bhair"
+    },
+    {
+      "id": "Leg",
+      "source_name": "Leg"
+    },
+    {
+      "id": "Machine2",
+      "source_name": "Machine"
+    },
+    {
+      "id": "Hair",
+      "source_name": "Hair"
+    },
+    {
+      "id": "Headdress",
+      "source_name": "Headdress"
+    },
+    {
+      "id": "Ponytail",
+      "source_name": "Ponytail"
+    },
+    {
+      "id": "Face",
+      "source_name": "Face"
+    },
+    {
+      "id": "Mhair",
+      "source_name": "Mhair"
+    },
+    {
+      "id": "Part26",
+      "source_name": "Bow tie"
+    },
+    {
+      "id": "Collar",
+      "source_name": "Collar"
+    },
+    {
+      "id": "Shirt2",
+      "source_name": "Shirt"
+    },
+    {
+      "id": "Solar",
+      "source_name": "Solar"
+    },
+    {
+      "id": "Part30",
+      "source_name": "GW-stone"
+    },
+    {
+      "id": "Part31",
+      "source_name": "Hand-L"
+    },
+    {
+      "id": "Part35",
+      "source_name": "Hand-R"
+    },
+    {
+      "id": "Part38",
+      "source_name": "Arm-L"
+    },
+    {
+      "id": "Part39",
+      "source_name": "Arm-R"
+    },
+    {
+      "id": "Part41",
+      "source_name": "Shose-L"
+    },
+    {
+      "id": "Part42",
+      "source_name": "Shose-R"
+    },
+    {
+      "id": "Leg2",
+      "source_name": "Leg"
+    },
+    {
+      "id": "Part43",
+      "source_name": "Shose-L-b"
+    },
+    {
+      "id": "Part44",
+      "source_name": "Shose-R-b"
+    },
+    {
+      "id": "Part",
+      "source_name": "M-screen"
+    },
+    {
+      "id": "Part2",
+      "source_name": "M-body"
+    },
+    {
+      "id": "Fhair",
+      "source_name": "Fhair"
+    },
+    {
+      "id": "Part5",
+      "source_name": "HD-L"
+    },
+    {
+      "id": "Part10",
+      "source_name": "HD-R"
+    },
+    {
+      "id": "ArtMesh55_Skinning2",
+      "source_name": "Phair-1(蒙皮)"
+    },
+    {
+      "id": "Part46",
+      "source_name": "Phair-1(旋转)"
+    },
+    {
+      "id": "ArtMesh55_Skinning",
+      "source_name": "Phair-1(蒙皮)"
+    },
+    {
+      "id": "Part45",
+      "source_name": "Phair-1(旋转)"
+    },
+    {
+      "id": "Part15",
+      "source_name": "Face-Memes"
+    },
+    {
+      "id": "Glasses",
+      "source_name": "Glasses"
+    },
+    {
+      "id": "Eyes",
+      "source_name": "Eyes"
+    },
+    {
+      "id": "Nose",
+      "source_name": "Nose"
+    },
+    {
+      "id": "Mouth",
+      "source_name": "Mouth"
+    },
+    {
+      "id": "Face2",
+      "source_name": "Face"
+    },
+    {
+      "id": "Part27",
+      "source_name": "Bow-L"
+    },
+    {
+      "id": "Part28",
+      "source_name": "Bow-R"
+    },
+    {
+      "id": "Ring",
+      "source_name": "Ring"
+    },
+    {
+      "id": "Part32",
+      "source_name": "L-Hand-1"
+    },
+    {
+      "id": "Part33",
+      "source_name": "L-Hand-2"
+    },
+    {
+      "id": "Ring3",
+      "source_name": "Ring"
+    },
+    {
+      "id": "Part36",
+      "source_name": "R-Hand-1"
+    },
+    {
+      "id": "Part37",
+      "source_name": "R-Hand-2"
+    },
+    {
+      "id": "Sleeve",
+      "source_name": "Sleeve"
+    },
+    {
+      "id": "Bandage",
+      "source_name": "Bandage"
+    },
+    {
+      "id": "Sleeve2",
+      "source_name": "Sleeve"
+    },
+    {
+      "id": "Part3",
+      "source_name": "M-wing"
+    },
+    {
+      "id": "Part4",
+      "source_name": "M-ring"
+    },
+    {
+      "id": "Part6",
+      "source_name": "HD-L-1"
+    },
+    {
+      "id": "Part7",
+      "source_name": "HD-L-2"
+    },
+    {
+      "id": "Part8",
+      "source_name": "HD-L-3"
+    },
+    {
+      "id": "Part9",
+      "source_name": "HD-L-4"
+    },
+    {
+      "id": "Part11",
+      "source_name": "HD-R-1"
+    },
+    {
+      "id": "Part12",
+      "source_name": "HD-R-2"
+    },
+    {
+      "id": "Part13",
+      "source_name": "HD-R-3"
+    },
+    {
+      "id": "Part14",
+      "source_name": "HD-R-4"
+    },
+    {
+      "id": "M1",
+      "source_name": "M1"
+    },
+    {
+      "id": "M2",
+      "source_name": "M2"
+    },
+    {
+      "id": "M3",
+      "source_name": "M3"
+    },
+    {
+      "id": "M4",
+      "source_name": "M4"
+    },
+    {
+      "id": "M5",
+      "source_name": "M5"
+    },
+    {
+      "id": "M6",
+      "source_name": "M6"
+    },
+    {
+      "id": "Part16",
+      "source_name": "Eye-Memes"
+    },
+    {
+      "id": "Part17",
+      "source_name": "L-Eye"
+    },
+    {
+      "id": "Part21",
+      "source_name": "R-Eye"
+    },
+    {
+      "id": "Part25",
+      "source_name": "Mouth-Memes"
+    },
+    {
+      "id": "Tlip",
+      "source_name": "Tlip"
+    },
+    {
+      "id": "Mouth3",
+      "source_name": "Mouth2"
+    },
+    {
+      "id": "Part34",
+      "source_name": "Hand-ring"
+    },
+    {
+      "id": "M7",
+      "source_name": "M1"
+    },
+    {
+      "id": "M8",
+      "source_name": "M2"
+    },
+    {
+      "id": "M9",
+      "source_name": "M3"
+    },
+    {
+      "id": "Tear",
+      "source_name": "Tear"
+    },
+    {
+      "id": "Part18",
+      "source_name": "L-Eyelash"
+    },
+    {
+      "id": "Part19",
+      "source_name": "L-Eyeball"
+    },
+    {
+      "id": "Tear3",
+      "source_name": "Tear"
+    },
+    {
+      "id": "Part22",
+      "source_name": "R-Eyelash"
+    },
+    {
+      "id": "Part23",
+      "source_name": "R-Eyeball"
+    },
+    {
+      "id": "M10",
+      "source_name": "M1"
+    },
+    {
+      "id": "M11",
+      "source_name": "M2"
+    },
+    {
+      "id": "M13",
+      "source_name": "M3"
+    },
+    {
+      "id": "Uteeth",
+      "source_name": "Uteeth"
+    },
+    {
+      "id": "Bteeth",
+      "source_name": "Bteeth"
+    },
+    {
+      "id": "Part20",
+      "source_name": "L-E-Highlight"
+    },
+    {
+      "id": "Pupil",
+      "source_name": "Pupil"
+    },
+    {
+      "id": "Part24",
+      "source_name": "R-E-Highlight"
+    },
+    {
+      "id": "Pupil3",
+      "source_name": "Pupil"
+    }
+  ],
+  "variants": [
+    {
+      "id": "E-Body-Coat.exp3"
+    },
+    {
+      "id": "E-Eye-Block.exp3"
+    },
+    {
+      "id": "E-Eye-Blue.exp3"
+    },
+    {
+      "id": "E-Eye-Fog.exp3"
+    },
+    {
+      "id": "E-Eye-Glasses.exp3"
+    },
+    {
+      "id": "E-Eye-Heart.exp3"
+    },
+    {
+      "id": "E-Eye-Shocked.exp3"
+    },
+    {
+      "id": "E-Eye-Smile.exp3"
+    },
+    {
+      "id": "E-Eye-Star.exp3"
+    },
+    {
+      "id": "E-Face-AllBlack.exp3"
+    },
+    {
+      "id": "E-Face-Angry.exp3"
+    },
+    {
+      "id": "E-Face-Black.exp3"
+    },
+    {
+      "id": "E-Face-Blood.exp3"
+    },
+    {
+      "id": "E-Face-Music.exp3"
+    },
+    {
+      "id": "E-Face-Question.exp3"
+    },
+    {
+      "id": "E-Face-Shocked.exp3"
+    },
+    {
+      "id": "E-Face-Sweat.exp3"
+    },
+    {
+      "id": "E-Hair-HeadDress.exp3"
+    },
+    {
+      "id": "E-Hair-HeadDressLight.exp3"
+    },
+    {
+      "id": "E-Hair-Ponytail.exp3"
+    },
+    {
+      "id": "E-Machine-Open.exp3"
+    },
+    {
+      "id": "E-Machine-Screen.exp3"
+    },
+    {
+      "id": "E-Mouth-Pout.exp3"
+    },
+    {
+      "id": "E-Mouth-Shh.exp3"
+    },
+    {
+      "id": "E-Mouth-Smile.exp3"
+    }
+  ],
+  "unparented_drawables": [
+    {
+      "id": "ArtMesh215"
+    }
+  ],
+  "legacy_contract_sha256": "76f32b65c80891acb254f8517d243fba18944cca9c017ea393a662580c8df2c3",
+  "drawables": [
+    {
+      "id": "Screen",
+      "part": "Part",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh2",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh5",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh6",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh8",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh9",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh11",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh12",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh14",
+      "part": "Part4",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh15",
+      "part": "Part4",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh16",
+      "part": "Part4",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh0",
+      "part": "Part2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh17",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh19",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh21",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh23",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh24",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh26",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh27",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh29",
+      "part": "Mhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh30",
+      "part": "Mhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh31",
+      "part": "Mhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh32",
+      "part": "Mhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh33",
+      "part": "Mhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "FHighLight",
+      "part": "Hair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh36",
+      "part": "Part6",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh37",
+      "part": "Part6",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh38",
+      "part": "Part7",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh39",
+      "part": "Part7",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh41",
+      "part": "Part8",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh42",
+      "part": "Part8",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh43",
+      "part": "Part9",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh44",
+      "part": "Part9",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh40",
+      "part": "Part5",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh58",
+      "part": "M2",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh59",
+      "part": "M2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh60",
+      "part": "M3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh61",
+      "part": "M4",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "blood",
+      "part": "M5",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "shocked",
+      "part": "M6",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Glasses2",
+      "part": "Glasses",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh63",
+      "part": "Glasses",
+      "renderable": true,
+      "masks": [
+        "ArtMesh64"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh64",
+      "part": "Glasses",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh65",
+      "part": "Glasses",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh66",
+      "part": "M7",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh67",
+      "part": "M7",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh68",
+      "part": "M7",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh69",
+      "part": "M7",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh70",
+      "part": "M8",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh72",
+      "part": "M8",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh74",
+      "part": "M9",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh75",
+      "part": "M9",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Tear2",
+      "part": "Tear",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "DropTear",
+      "part": "Tear",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh78",
+      "part": "Part18",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh79",
+      "part": "Part18",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh80",
+      "part": "Part18",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh81",
+      "part": "Part18",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh83",
+      "part": "Part20",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh84",
+      "part": "Part20",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh85",
+      "part": "Part20",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "Pupil2",
+      "part": "Pupil",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh87",
+      "part": "Pupil",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh88",
+      "part": "Part19",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh89",
+      "part": "Part19",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh76",
+      "part": "Part17",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh77",
+      "part": "Part17",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh90",
+      "part": "Part17",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh103",
+      "part": "Part23",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh104",
+      "part": "Part23",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh92",
+      "part": "Part21",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Nose2",
+      "part": "Nose",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh106",
+      "part": "Nose",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "M",
+      "part": "M10",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "M12",
+      "part": "M11",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "M14",
+      "part": "M13",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "TUlip",
+      "part": "Tlip",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "TBlip",
+      "part": "Tlip",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh110",
+      "part": "Bteeth",
+      "renderable": true,
+      "masks": [
+        "ArtMesh113"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh111",
+      "part": "Bteeth",
+      "renderable": true,
+      "masks": [
+        "ArtMesh113"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "Mouth2",
+      "part": "Mouth",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh114",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh117",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh120",
+      "part": "Part27",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh121",
+      "part": "Part27",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Bow",
+      "part": "Part26",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh132",
+      "part": "Collar",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh135",
+      "part": "Shirt2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Shirt3",
+      "part": "Shirt2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh136",
+      "part": "Neck",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh137",
+      "part": "Neck",
+      "renderable": true,
+      "masks": [
+        "ArtMesh138"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh138",
+      "part": "Neck",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh139",
+      "part": "Neck",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Clip",
+      "part": "Solar",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "earth",
+      "part": "Solar",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "sol",
+      "part": "Solar",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "line",
+      "part": "Solar",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh143",
+      "part": "Coat",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh144",
+      "part": "Coat",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh145",
+      "part": "Part30",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh146",
+      "part": "Part30",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh147",
+      "part": "Part30",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh148",
+      "part": "Part30",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh149",
+      "part": "Part29",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh150",
+      "part": "Part29",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh151",
+      "part": "Part29",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "GW",
+      "part": "Part29",
+      "renderable": true,
+      "masks": [
+        "ArtMesh150"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh152",
+      "part": "Part29",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh153",
+      "part": "Part29",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh154",
+      "part": "Part29",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Ring2",
+      "part": "Ring",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh161",
+      "part": "Part34",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh162",
+      "part": "Part34",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh163",
+      "part": "Part34",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Ring4",
+      "part": "Ring3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh170",
+      "part": "Part37",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh171",
+      "part": "Part37",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh172",
+      "part": "Part37",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh173",
+      "part": "Part37",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh174",
+      "part": "Part37",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh175",
+      "part": "Sleeve",
+      "renderable": true,
+      "masks": [
+        "ArtMesh176"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh176",
+      "part": "Sleeve",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh177",
+      "part": "Sleeve",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh178",
+      "part": "Sleeve",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh179",
+      "part": "Bandage",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh180",
+      "part": "Bandage",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh181",
+      "part": "Bandage",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Bandage2",
+      "part": "Bandage",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh182",
+      "part": "Part38",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh183",
+      "part": "Part38",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh185",
+      "part": "Part38",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh186",
+      "part": "Sleeve2",
+      "renderable": true,
+      "masks": [
+        "ArtMesh187"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh187",
+      "part": "Sleeve2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh188",
+      "part": "Sleeve2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh189",
+      "part": "Sleeve2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh190",
+      "part": "Part39",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh191",
+      "part": "Part39",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh192",
+      "part": "Part39",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh193",
+      "part": "Part39",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Body2",
+      "part": "Body",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh194",
+      "part": "Skirt",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh195",
+      "part": "Skirt",
+      "renderable": true,
+      "masks": [
+        "ArtMesh196"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh196",
+      "part": "Skirt",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Skirt2",
+      "part": "Skirt",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh197",
+      "part": "Skirt",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh198",
+      "part": "Skirt",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh199",
+      "part": "Skirt",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh200",
+      "part": "Bhair",
+      "renderable": true,
+      "masks": [
+        "ArtMesh201"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh201",
+      "part": "Bhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh202",
+      "part": "Bhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh203",
+      "part": "Part41",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Shose",
+      "part": "Part41",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh205",
+      "part": "Part41",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh206",
+      "part": "Part42",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Shose2",
+      "part": "Part42",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh208",
+      "part": "Part42",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh209",
+      "part": "Leg2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh210",
+      "part": "Leg2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh211",
+      "part": "Part43",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh212",
+      "part": "Part43",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh213",
+      "part": "Part44",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh214",
+      "part": "Part44",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh215",
+      "part": null,
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh28",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh216",
+      "part": "Part11",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh217",
+      "part": "Part11",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh218",
+      "part": "Part12",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh219",
+      "part": "Part12",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh221",
+      "part": "Part13",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh222",
+      "part": "Part13",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh223",
+      "part": "Part14",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh224",
+      "part": "Part14",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh35",
+      "part": "Part6",
+      "renderable": true,
+      "masks": [
+        "ArtMesh36"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh45",
+      "part": "Part7",
+      "renderable": true,
+      "masks": [
+        "ArtMesh38"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh46",
+      "part": "Part8",
+      "renderable": true,
+      "masks": [
+        "ArtMesh41"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh47",
+      "part": "Part9",
+      "renderable": true,
+      "masks": [
+        "ArtMesh43"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh225",
+      "part": "Part11",
+      "renderable": true,
+      "masks": [
+        "ArtMesh216"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh226",
+      "part": "Part12",
+      "renderable": true,
+      "masks": [
+        "ArtMesh218"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh227",
+      "part": "Part13",
+      "renderable": true,
+      "masks": [
+        "ArtMesh221"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh56",
+      "part": "Part14",
+      "renderable": true,
+      "masks": [
+        "ArtMesh223"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh228",
+      "part": "Part21",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh229",
+      "part": "Pupil3",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh91",
+      "part": "Pupil3",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "Pupil5",
+      "part": "Pupil3",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh86",
+      "part": "Pupil",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh82",
+      "part": "Part18",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh102",
+      "part": "Part24",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh101",
+      "part": "Part24",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh232",
+      "part": "Part22",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh231",
+      "part": "Part22",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh100",
+      "part": "Part22",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh99",
+      "part": "Part22",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh98",
+      "part": "Part22",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh93",
+      "part": "Part21",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "DropTear3",
+      "part": "Tear",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Tear5",
+      "part": "Tear",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh18",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh20",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh22",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh25",
+      "part": "Fhair",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "Facecolor",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh116",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh234",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh54",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [
+        "Facecolor"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh115",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh235",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh233",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh48",
+      "part": "Mhair",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh49",
+      "part": "Part10",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh94",
+      "part": "Part24",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh62",
+      "part": "ArtMesh55_Skinning",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh71",
+      "part": "ArtMesh55_Skinning",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh73",
+      "part": "ArtMesh55_Skinning",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh95",
+      "part": "ArtMesh55_Skinning",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh96",
+      "part": "ArtMesh55_Skinning",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh97",
+      "part": "ArtMesh55_Skinning",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh105",
+      "part": "ArtMesh55_Skinning",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh220",
+      "part": "ArtMesh55_Skinning",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh230",
+      "part": "ArtMesh55_Skinning",
+      "renderable": false,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh245",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": false,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh244",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh243",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh242",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh241",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh240",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh239",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh238",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh237",
+      "part": "ArtMesh55_Skinning2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh113",
+      "part": "Mouth3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh118",
+      "part": "Bteeth",
+      "renderable": true,
+      "masks": [
+        "ArtMesh113"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh109",
+      "part": "Uteeth",
+      "renderable": true,
+      "masks": [
+        "ArtMesh113"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh57",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh107",
+      "part": "M1",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "Tongue",
+      "part": "Bteeth",
+      "renderable": true,
+      "masks": [
+        "ArtMesh113"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh108",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh246",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh247",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh248",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh249",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh250",
+      "part": "Face2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh125",
+      "part": "Part27",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh124",
+      "part": "Part27",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh128",
+      "part": "Part28",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh127",
+      "part": "Part28",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh126",
+      "part": "Part28",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh131",
+      "part": "Part28",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh129",
+      "part": "Part28",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh130",
+      "part": "Part28",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh122",
+      "part": "Part27",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh123",
+      "part": "Part27",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh119",
+      "part": "Part27",
+      "renderable": true,
+      "masks": [
+        "ArtMesh122"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh251",
+      "part": "Part27",
+      "renderable": true,
+      "masks": [
+        "ArtMesh120"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh253",
+      "part": "Part28",
+      "renderable": true,
+      "masks": [
+        "ArtMesh129"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh252",
+      "part": "Part28",
+      "renderable": true,
+      "masks": [
+        "ArtMesh126"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh254",
+      "part": "Collar",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh142",
+      "part": "Coat",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh141",
+      "part": "Solar",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh140",
+      "part": "Solar",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh34",
+      "part": "Part41",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh50",
+      "part": "Part42",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh258",
+      "part": "Part32",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh257",
+      "part": "Part32",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh256",
+      "part": "Part32",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh255",
+      "part": "Part32",
+      "renderable": true,
+      "masks": [
+        "ArtMesh258"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh207",
+      "part": "Part32",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh204",
+      "part": "Part32",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh155",
+      "part": "Part36",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh156",
+      "part": "Part36",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh157",
+      "part": "Part36",
+      "renderable": true,
+      "masks": [
+        "ArtMesh160"
+      ],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh158",
+      "part": "Part36",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh159",
+      "part": "Part36",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh160",
+      "part": "Part36",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh184",
+      "part": "Part38",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh51",
+      "part": "Part33",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ImaskR",
+      "part": "Part23",
+      "renderable": true,
+      "masks": [
+        "ArtMesh93"
+      ],
+      "blend_mode": 1
+    },
+    {
+      "id": "ImaskL",
+      "part": "Part19",
+      "renderable": true,
+      "masks": [
+        "ArtMesh90"
+      ],
+      "blend_mode": 1
+    },
+    {
+      "id": "Mmask",
+      "part": "Part2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh4",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh52",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh7",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh10",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh13",
+      "part": "Part3",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh3",
+      "part": "Part2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh1",
+      "part": "Part2",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh",
+      "part": "Part",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "S1",
+      "part": "Part40",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "S2",
+      "part": "Part40",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "S3",
+      "part": "Part40",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "S4",
+      "part": "Part40",
+      "renderable": true,
+      "masks": [],
+      "blend_mode": 0
+    },
+    {
+      "id": "ArtMesh53",
+      "part": "Part40",
+      "renderable": true,
+      "masks": [
+        "ImaskR",
+        "ImaskL"
+      ],
+      "blend_mode": 2
+    }
+  ]
+}

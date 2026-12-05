@@ -116,7 +116,14 @@ def bridge_steps(readback, calibration, follow_grip=False):
     return steps
 
 
-def attach_bridge(mesh, steps, blueprint_name, folder=FOLDER):
+GUIDED_SKIRT_PROFILE = 'smooth_shell_pelvis_front_support_guided'
+COAT_CLEARANCE_SKIRT_PROFILE = 'smooth_shell_pelvis_front_support_coat_clearance'
+COAT_RECOVERY_SKIRT_PROFILE = 'smooth_shell_pelvis_front_support_coat_recovery'
+COAT_SKIRT_PROFILES = (COAT_CLEARANCE_SKIRT_PROFILE, COAT_RECOVERY_SKIRT_PROFILE)
+GUIDED_SKIRT_PROFILES = (GUIDED_SKIRT_PROFILE, *COAT_SKIRT_PROFILES)
+
+
+def attach_bridge(mesh, steps, blueprint_name, folder=FOLDER, *, skirt_profile=''):
     blueprint_path = folder + '/' + blueprint_name
     skeleton = mesh.get_editor_property('skeleton')
     assert skeleton is not None
@@ -128,9 +135,16 @@ def attach_bridge(mesh, steps, blueprint_name, folder=FOLDER):
     assert blueprint is not None
     if blueprint.get_editor_property('target_skeleton') != skeleton:
         blueprint.set_editor_property('target_skeleton', skeleton)
-    compile_result = tool.build_bai_qi_bridge_graph(blueprint, json.dumps({'steps': steps}))
+    spec = {'steps': steps}
+    if skirt_profile in GUIDED_SKIRT_PROFILES:
+        spec['skirt_pose_driver'] = {'target_degrees': 111., 'radius_degrees': 42., 'full_weight': .33,
+                                    'travel_cm': .34, 'release_start': .496, 'release_end': .815,
+                                    'release_weight': .74}
+    compile_result = tool.build_bai_qi_bridge_graph(blueprint, json.dumps(spec))
     assert compile_result.startswith('ok'), compile_result
     tool.set_post_process_anim_blueprint(mesh, blueprint.generated_class())
+    if 'skirt_pose_driver' in spec:
+        assert asset_library.save_asset(blueprint_path + '_SkirtPose')
     asset_library.save_loaded_asset(blueprint)
     return blueprint_path
 

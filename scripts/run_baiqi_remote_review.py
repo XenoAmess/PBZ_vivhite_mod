@@ -11,7 +11,7 @@ import subprocess
 import tempfile
 import time
 from urllib.error import HTTPError
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 from urllib.request import ProxyHandler, Request, build_opener
 import uuid
 import zipfile
@@ -25,6 +25,7 @@ DEFAULT_CASES = ('arms_forward', 'arms_abduction', 'Hun_BaiShanDual_Attack_A')
 SUITE = ROOT / 'qa/suites/humanoid_v1_1.json'
 RUNNER = ROOT / 'scripts/run_baiqi_cc0_motion_review.py'
 REMOTE_RECIPE = 'fb7e7cf55f4753d8f81242b7afc62d9ae8338f6e'
+BIFROST_JOBS = '/v1/async/images/generations'
 # The LAN gateway must be reached directly even when a general HTTPS proxy is set.
 HTTP = build_opener(ProxyHandler({}))
 
@@ -108,12 +109,14 @@ def extract_verified(path, output, digest, params, models, donor, control):
     return manifest
 
 
-def run_remote(args, params, models, work):
-    base = args.service_url.rstrip('/')
-    address = urlsplit(base)
-    if (address.scheme not in ('http', 'https') or not address.hostname
-            or address.username or address.path or address.query or address.fragment):
-        raise ValueError('Supply the HTTP(S) service origin without credentials in the URL.')
+def write_receipt(path, receipt):
+    with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent, delete=False) as output:
+        pending = Path(output.name)
+        output.write(json.dumps(receipt, indent=2, ensure_ascii=False) + '\n')
+    pending.replace(path)
+
+
+def submit_render(base, args, params, models, work, receipt_path):
     state = response_json(base, '/v1/service/status')
     if not state.get('ready') or not state.get('accepting_jobs'):
         raise RuntimeError('The unified service is not accepting work.')
@@ -127,47 +130,98 @@ def run_remote(args, params, models, work):
             payload=stream, headers={'Content-Type': 'application/zip', 'Content-Length': str(archive.stat().st_size)},
             timeout=25) as response:
         response.read()
-    body = {'kind': 'blender_review', 'source_commit': REMOTE_RECIPE, 'input_sha256': digest, 'params': params}
-    headers = {'Idempotency-Key': 'pbz-' + uuid.uuid4().hex}
-    try:
-        job = response_json(base, '/v1/render/jobs', method='POST', payload=body, headers=headers)
-    except HTTPError:
-        raise
-    except (OSError, HTTPException):
-        job = response_json(base, '/v1/render/jobs', method='POST', payload=body, headers=headers)
-    job_id = job['job_id']
-    if not re.fullmatch(r'render_[a-zA-Z0-9_-]+', job_id):
-        raise ValueError('Unexpected Blender job ID.')
-    endpoint = f'/v1/render/jobs/{job_id}'
-    started = last_update = time.monotonic()
-    progress = None
-    print(f'Remote Blender job {job_id}', flush=True)
-    try:
-        while True:
-            job = response_json(base, endpoint)
-            status = job['status']
-            if status == 'completed':
-                break
-            if status in ('failed', 'cancelled'):
-                raise RuntimeError(f'Remote render {status}: {job.get("error")}')
-            now = time.monotonic()
-            if job.get('progress') != progress:
-                progress = job.get('progress')
-                last_update = now
-            if status == 'queued' and now - started >= args.queue_timeout:
-                raise TimeoutError(f'Remote queue exceeded {args.queue_timeout} seconds.')
-            if now - last_update >= args.stall_timeout:
-                raise TimeoutError(f'Remote render reported no progress for {args.stall_timeout} seconds.')
-            if now - started > args.queue_timeout + params['timeout_seconds'] + 30:
-                raise TimeoutError('Remote render exceeded its total budget.')
-            time.sleep(2)
-    except (OSError, RuntimeError, ValueError, KeyError, HTTPException, KeyboardInterrupt):
+    body = {'model': 'blender-review', 'prompt': 'PBZ 动作验收',
+            'render_idempotency_key': 'pbz-' + uuid.uuid4().hex,
+            'render': {'kind': 'blender_review', 'source_commit': REMOTE_RECIPE,
+                       'input_sha256': digest, 'params': params}}
+    receipt = {'service_url': base, **body}
+    # Reserve this output's submission before POST so a lost response cannot create a second job.
+    with receipt_path.open('x', encoding='utf-8') as output:
+        json.dump(receipt, output, indent=2, ensure_ascii=False)
+        output.write('\n')
+    with request(base, BIFROST_JOBS, method='POST', payload=body) as response:
+        if response.status != 202:
+            raise RuntimeError(f'Expected HTTP 202 from Bifrost, received {response.status}.')
+        submission = json.load(response)
+    for key in ('id', 'request_id'):
+        value = submission[key]
+        if not isinstance(value, str) or not value:
+            raise ValueError(f'Bifrost submission is missing {key}.')
+        receipt[key] = value
+    write_receipt(receipt_path, receipt)
+    return receipt
+
+
+def wait_for_render(base, args, params, receipt):
+    async_id = quote(receipt['id'], safe='')
+    endpoint = f'{BIFROST_JOBS}/{async_id}'
+    started = last_response = time.monotonic()
+    print(f'Bifrost Blender job {receipt["id"]}, request {receipt["request_id"]}', flush=True)
+    while True:
+        now = time.monotonic()
+        status = None
         try:
-            with request(base, endpoint, method='DELETE', timeout=3):
-                pass
+            job = response_json(base, endpoint)
+        except HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504):
+                raise
         except (OSError, HTTPException):
             pass
-        raise
+        else:
+            last_response = now
+            if job.get('id') != receipt['id'] or job.get('request_id') != receipt['request_id']:
+                raise ValueError('Bifrost status does not match the saved submission IDs.')
+            status = job['status']
+            if status == 'completed':
+                images = job['result']['data']
+                if not images:
+                    raise ValueError('Bifrost completed without any rendered images.')
+                image_url = urlsplit(images[0]['url'])
+                match = re.fullmatch(r'/v1/render/jobs/(render_[a-zA-Z0-9_-]+)/images/.+', image_url.path)
+                if not match:
+                    raise ValueError('Bifrost image URL does not contain a Blender render ID.')
+                return match[1]
+            if status in ('failed', 'cancelled', 'canceled', 'expired'):
+                raise RuntimeError(f'Bifrost render {status}: {job.get("error")}')
+        if status in ('queued', 'pending') and now - started >= args.queue_timeout:
+            raise TimeoutError(f'Bifrost queue exceeded {args.queue_timeout} seconds. Resume the saved job.')
+        if now - last_response >= args.stall_timeout:
+            raise TimeoutError('Bifrost status queries stalled. Resume the saved job.')
+        if now - started >= args.queue_timeout + params['timeout_seconds'] + 30:
+            raise TimeoutError('Bifrost render exceeded the polling budget. Resume the saved job.')
+        # The async status has no verified render ID while the renderer is active.
+        time.sleep(2)
+
+
+def run_remote(args, params, models, work):
+    base = args.service_url.rstrip('/')
+    address = urlsplit(base)
+    if (address.scheme not in ('http', 'https') or not address.hostname
+            or address.username or address.path or address.query or address.fragment):
+        raise ValueError('Supply the HTTP(S) service origin without credentials in the URL.')
+    receipt_path = args.out / 'bifrost_submission.json'
+    if receipt_path.is_file():
+        receipt = json.loads(receipt_path.read_text(encoding='utf-8'))
+        if (receipt['service_url'] != base or receipt['render']['params'] != params
+                or receipt['render']['source_commit'] != REMOTE_RECIPE):
+            raise ValueError('The saved submission belongs to a different service or render request.')
+        if not receipt.get('id') or not receipt.get('request_id'):
+            raise RuntimeError(f'Bifrost acceptance could not be confirmed. Check {receipt_path}.')
+    else:
+        receipt = submit_render(base, args, params, models, work, receipt_path)
+
+    job_id = receipt.get('render_id')
+    if not job_id:
+        job_id = wait_for_render(base, args, params, receipt)
+        receipt['render_id'] = job_id
+        write_receipt(receipt_path, receipt)
+    if not re.fullmatch(r'render_[a-zA-Z0-9_-]+', job_id):
+        raise ValueError('Unexpected Blender render ID.')
+    endpoint = f'/v1/render/jobs/{job_id}'
+    job = response_json(base, endpoint)
+    if job.get('id') != job_id or job.get('status') != 'completed':
+        raise ValueError('The renderer did not confirm the completed job.')
+    digest = receipt['render']['input_sha256']
     result_file = work / 'result.zip'
     with request(base, endpoint + '/result', timeout=25) as response, result_file.open('wb') as output:
         declared_hash = response.headers.get('X-Result-SHA256')
@@ -178,7 +232,8 @@ def run_remote(args, params, models, work):
             or result_info['bytes'] != result_file.stat().st_size):
         raise ValueError('Result ZIP did not match the HTTP or job metadata.')
     manifest = extract_verified(result_file, work / 'result', digest, params, models, args.donor, args.cc0_control)
-    return {'backend': 'remote', 'job_id': job_id, 'result_sha256': result_sha, 'input_sha256': digest,
+    return {'backend': 'remote', 'job_id': job_id, 'bifrost_id': receipt['id'], 'request_id': receipt['request_id'],
+            'result_sha256': result_sha, 'input_sha256': digest,
             'queue_seconds': job.get('queue_seconds'), 'run_seconds': job.get('run_seconds'),
             'gpu': manifest['gpu'], 'render_seconds': manifest['render_seconds'], 'images': manifest['images']}
 
@@ -225,8 +280,8 @@ def main():
     parser.add_argument('--resolution', type=int, nargs=2, default=[1280, 1280])
     parser.add_argument('--samples', type=int, default=32)
     parser.add_argument('--timeout', type=int, default=1800, help='Worker render budget in seconds.')
-    parser.add_argument('--queue-timeout', type=int, default=60)
-    parser.add_argument('--stall-timeout', type=int, default=120)
+    parser.add_argument('--queue-timeout', type=int, default=60, help='Bifrost pending and queue allowance in seconds.')
+    parser.add_argument('--stall-timeout', type=int, default=120, help='Maximum time without a successful status query.')
     args = parser.parse_args()
     args.donor, args.cc0_control, args.out = (path.resolve() for path in (args.donor, args.cc0_control, args.out))
     params = {'forms': args.form or list(FORMS), 'cases': args.case or list(DEFAULT_CASES),
