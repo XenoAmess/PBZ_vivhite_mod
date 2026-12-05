@@ -3,6 +3,7 @@
 import argparse
 import json
 from pathlib import Path
+from struct import unpack_from
 import sys
 
 import bpy
@@ -51,8 +52,12 @@ def create_section(row, source):
     slot = row['slot']
     title = f'{slot:02d} {MATERIALS[slot - 18]}'
     mesh = bpy.data.meshes.new(title)
-    vertices = [(x * .01, -y * .01, z * .01) for x, y, z in zip(*[iter(row['positions_cm'])] * 3)]
-    faces = list(zip(*[iter(row['triangles'])] * 3))
+    positions = row['positions_cm']
+    indices = row['triangles']
+    assert len(positions) % 3 == len(indices) % 3 == 0
+    vertices = [(positions[i] * .01, -positions[i + 1] * .01, positions[i + 2] * .01)
+                for i in range(0, len(positions), 3)]
+    faces = [tuple(indices[i:i + 3]) for i in range(0, len(indices), 3)]
     coordinates = list(zip(row['uv0'][::2], row['uv0'][1::2], strict=True))
     assert len(vertices) == len(coordinates) and faces
     mesh.from_pydata(vertices, [], faces)
@@ -63,6 +68,11 @@ def create_section(row, source):
         uv.uv[loop.index].vector = (u, 1. - v)
     for polygon in mesh.polygons:
         polygon.use_smooth = True
+    if 'normals' in row:
+        values = row['normals']
+        assert len(values) == len(positions)
+        mesh.normals_split_custom_set_from_vertices([(values[i], -values[i + 1], values[i + 2])
+                                                     for i in range(0, len(values), 3)])
     obj = bpy.data.objects.new(title, mesh)
     bpy.context.collection.objects.link(obj)
     material, path = material_for(row, source)
@@ -71,25 +81,44 @@ def create_section(row, source):
     return {'slot': slot, 'triangles': len(mesh.polygons), 'vertices': len(mesh.vertices), 'base_color_packed': bool(path)}
 
 
+def inspect_gltf(path, expected_faces):
+    binary = path.read_bytes()
+    magic, version, length, json_size, chunk_type = unpack_from('<4sIII4s', binary)
+    assert (magic, version, length, chunk_type) == (b'glTF', 2, len(binary), b'JSON')
+    model = json.loads(binary[20:20 + json_size])
+    primitives = [primitive for mesh in model['meshes'] for primitive in mesh['primitives']]
+    triangles = sum(model['accessors'][primitive['indices']]['count'] // 3 for primitive in primitives)
+    assert triangles == expected_faces and all(primitive.get('mode', 4) == 4 for primitive in primitives)
+    assert all('bufferView' in image and 'uri' not in image for image in model['images'])
+    return {'triangles': triangles, 'primitives': len(primitives), 'embedded_images': len(model['images'])}
+
+
 def build_form(data, source, out, form):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.scene.unit_settings.system = 'METRIC'
     rows = [row for row in data['sections'] if form == 'coat_on' or row['slot'] not in data['coat_slots']]
     assert len(rows) == (26 if form == 'coat_on' else 22)
     readback = [create_section(row, source) for row in rows]
-    assert sum(row['base_color_packed'] for row in readback) >= len(rows) - 2
+    assert all(row['base_color_packed'] for row in readback), 'Every visible section must carry its authored base color.'
     bpy.ops.file.pack_all()
     for image in bpy.data.images:
         if image.source == 'FILE':
             assert image.packed_file is not None
             image.filepath = '//' + Path(image.filepath).name
     name = f"BaiQi_{data['checkpoint']}_{form}"
+    blend = out / f'{name}.blend'
+    gltf = out / f'{name}.glb'
+    face_count = sum(row['triangles'] for row in readback)
     bpy.context.preferences.filepaths.save_version = 0
-    bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{name}.blend'))
-    bpy.ops.export_scene.gltf(filepath=str(out / f'{name}.glb'), export_format='GLB', export_yup=True)
-    assert (out / f'{name}.glb').stat().st_size > 0
-    return {'form': form, 'sections': readback, 'triangles': sum(row['triangles'] for row in readback),
-            'packed_images': sum(image.packed_file is not None for image in bpy.data.images)}
+    bpy.ops.wm.save_as_mainfile(filepath=str(blend))
+    bpy.ops.export_scene.gltf(filepath=str(gltf), export_format='GLB', export_yup=True)
+    gltf_readback = inspect_gltf(gltf, face_count)
+    bpy.ops.wm.open_mainfile(filepath=str(blend))
+    assert len(bpy.data.objects) == len(rows) and all(obj.type == 'MESH' for obj in bpy.data.objects)
+    assert sum(len(obj.data.polygons) for obj in bpy.data.objects) == face_count
+    assert all(image.packed_file is not None for image in bpy.data.images if image.source == 'FILE')
+    return {'form': form, 'sections': readback, 'triangles': face_count,
+            'packed_images': sum(image.packed_file is not None for image in bpy.data.images), 'glb': gltf_readback}
 
 
 def main():
@@ -101,6 +130,8 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     forms = [build_form(data, args.source, args.out, name) for name in ('coat_on', 'coat_off')]
     evidence = {key: data[key] for key in ('checkpoint', 'source_mesh_sha256', 'source_stage_sha256')}
+    if 'verified_cooked_mesh_glb_sha256' in data:
+        evidence['verified_cooked_mesh_glb_sha256'] = data['verified_cooked_mesh_glb_sha256']
     evidence.update(forms=forms, units='metres', geometry='visible authored neutral-pose sections',
                     materials='portable base color and scalar PBR with packed textures')
     (args.out / 'model_readback.json').write_text(json.dumps(evidence, indent=2) + '\n', encoding='utf-8')

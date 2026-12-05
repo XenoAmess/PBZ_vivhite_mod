@@ -9,6 +9,11 @@
 | `BaiQi_4240_Windows_Mod.zip` | 外观槽 7351、白绮外观容器三件套、原生皮肤补偿及其脚本。 [Windows 下载](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-mod-4240) |
 | `BaiQi_4240_Model_Archive.zip` | 穿外套与脱外套两套 Blender 和 GLB 网格，附材质、贴图和导入回读。 [模型下载](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-model-4240) |
 
+| 附件 | SHA-256 |
+| --- | --- |
+| Windows Mod | `89e94b4ce3a8c8128cf521dc7c88b22731f37951e6eb3e400e066f5cc1bd701d` |
+| 3D 模型 | `7a0c337031aeaf6eacefc174e51536ebc2ab6f67b775b0ad0e94d371d75b6f5d` |
+
 1. 准备 Windows Steam 版《影之刃零》、PBZ Outfit Framework 与 PBZModLoader。外观框架提供衣装槽 7351。伊芙战斗语音单独管理。 [框架及 054 历史安装说明](../qa/releases/baiqi_054_standalone.md) [语音适配说明](../qa/releases/baiqi_054_eve.md)
 2. 退出游戏，把同一外观槽先前的白绮外观 `.pak`、`.utoc`、`.ucas` 一起移到游戏加载目录外备份。将新版压缩包内的 `ProjectPBZ/` 合并到游戏根目录。压缩包的 `manifest.json` 给出每个文件的 SHA-256。
 3. 确认 PBZModLoader 的 `baiqi-native-skin` 启用。下次启动游戏后，在「角色 → 外观」选择「白绮」。右侧开关控制外套。
@@ -18,11 +23,15 @@
 
 ## 模型与维护
 
-Blender 资产中的可见网格可按材质槽编辑。GLB 用于外部引擎导入，贴图随文件打包。模型附件保存中立姿势几何、UV 和便携材质。游戏骨骼、动作图、Chaos 布料及姿态驱动修形由 Windows Mod 提供。
+Blender 资产中的可见网格可按材质槽编辑。GLB 用于外部引擎导入，贴图随文件打包。模型附件保存中立姿势几何、UV 和便携材质。骨骼绑定、动作图、Chaos 布料及姿态驱动修形在 Windows Mod 与原版游戏的组合中生效。
 
 调整造型时同时检查穿外套和脱外套两套形态。第 40–43 槽控制可移除外套。第 23 槽包含裙片，唐式格挡的动作峰值使用第 19 路姿态驱动。人体自身穿模优先修复。人物与武器间的穿模可按项目验收规则接受。 [动作验收规则](../qa/README.md#白绮模型动作验收)
 
 制作所用模型检查点、Mod 包和模型包的依赖关系通过两个附件各自的 `manifest.json` 留档。`scripts/ue_export_baiqi_release_mesh.py` 从经哈希确认的 UE 工程导出可见网格及白绮贴图。`scripts/build_baiqi_release_model.py` 将导出结果转换为两种形态。`scripts/package_baiqi_public_release.py` 校验候选并生成两个公开附件。经缓存复拍的验证图和阶段报告保存在本机验收工作区。
+
+本次模型附件从经哈希校验的 Windows 容器导出。穿外套有 26 个可见分区及 100,535 个三角面，脱外套有 22 个分区及 93,211 个三角面。每个可见分区均有打包底色贴图。两份 Blender 文件已重新打开，GLB 已核对三角面数和内嵌贴图。Unreal 独立回读与 Windows 容器的可见分区、材质名和逐分区三角面数一致。
+
+重建本次模型包时，用 `export_baiqi_cooked_release_mesh.py --stage … --runtime … --out …` 读取该检查点的 `runtime_stage.json` 和已签出 Windows 容器目录。中间目录里的 `private-readback/` 供本机排查。也可从对应 UE 工程启动 Python commandlet，设置 `PBZ_BAIQI_RELEASE_STAGE` 和 `PBZ_BAIQI_RELEASE_MESH_OUT` 后用 Unreal 导出器复核。Blender 后台执行 `build_baiqi_release_model.py`，在 `--` 后传入 `--source` 中间目录和 `--out` 交付目录。
 
 ## 已验收和待检项
 

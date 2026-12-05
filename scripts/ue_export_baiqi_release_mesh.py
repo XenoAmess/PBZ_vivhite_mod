@@ -53,6 +53,12 @@ def main():
         row['uv0'] = layout['uv0']
         material = unreal.load_asset(stage['materials'][slot])
         row['material'] = material.get_name()
+        overrides = material.get_editor_property('base_property_overrides')
+        if overrides.get_editor_property('override_blend_mode'):
+            blend_mode = overrides.get_editor_property('blend_mode')
+        else:
+            blend_mode = material.get_editor_property('parent').get_editor_property('blend_mode')
+        row['masked'] = blend_mode == unreal.BlendMode.BLEND_MASKED
         row['maps'] = {}
         for parameter in material_editor.get_texture_parameter_names(material):
             texture = material_editor.get_material_instance_texture_parameter_value(material, parameter)
@@ -79,7 +85,10 @@ def main():
     data = {'checkpoint': stage['model'], 'source_mesh_sha256': stage['runtime_mesh_sha256'],
             'source_stage_sha256': digest(stage_path), 'coat_slots': stage['runtime_wardrobe_slots'],
             'sections': geometry}
-    (out / 'release_mesh.json').write_text(json.dumps(data, separators=(',', ':')) + '\n', encoding='utf-8')
+    destination = out / 'release_mesh.json'
+    temporary = destination.with_suffix('.json.tmp')
+    temporary.write_text(json.dumps(data, separators=(',', ':')) + '\n', encoding='utf-8')
+    temporary.replace(destination)
     print(f'BAIQI_RELEASE_MESH {len(geometry)} slots, {len(exported)} textures', flush=True)
 
 
