@@ -2,6 +2,8 @@
 
 > Windows 玩家请使用 [4240.1 外观与伊芙语音整合包](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-mod-4240.1)。下文的 4240 原版在 Steam 构建 26936481 读档进关时会崩溃。新版的安装、语音授权来源和验证结果见[使用说明](BaiQi_4240_Eve.md)与[实机验收](BaiQi_4240_Eve_QA.md)。
 
+2026 年 12 月 22 日，4240.1 已在 [Nexus Mods 第 2104 号页面](https://www.nexusmods.com/phantombladezero/mods/2104)发布。后续更新沿用该页面。[文件页](https://www.nexusmods.com/phantombladezero/mods/2104?tab=files)提供手动下载，发布时核对了包内 15 项文件。站内依赖搜索在发布时返回错误，未能设置下载前的依赖提示。请先按正文链接安装 [PBZ - Outfit Framework](https://www.nexusmods.com/phantombladezero/mods/903) 和 [PBZModLoader](https://www.nexusmods.com/phantombladezero/mods/113)。伊芙战斗语音已内置。
+
 4240 是可编辑模型版本。模型保留白发、紫色虹膜、镜框和深蓝金边衣装。领口、攀梯前襟、侧腰内衬、面颊及穿外套唐式格挡的裙片已完成本版离线复验。下文保留 4240 初版交接记录。
 
 ## 下载与安装

@@ -4,7 +4,7 @@
 
 **白绮 4240.1 已整合伊芙战斗语音。** Windows 包修复了旧版进关崩溃和刘海、头饰贴图异常，已在 Steam 构建 26936481 复测。使用中文配音，选择白绮即可启用专属战斗语音。感谢 [limbic7 的原版语音 Mod](https://www.nexusmods.com/phantombladezero/mods/599)。
 
-[下载 Windows 整合包](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-mod-4240.1) · [安装与致谢](docs/BaiQi_4240_Eve.md) · [实机验收](docs/BaiQi_4240_Eve_QA.md) · [可编辑 4240 模型](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-model-4240)
+[Nexus Mods 下载](https://www.nexusmods.com/phantombladezero/mods/2104?tab=files) · [GitHub 下载](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-mod-4240.1) · [安装与致谢](docs/BaiQi_4240_Eve.md) · [实机验收](docs/BaiQi_4240_Eve_QA.md) · [可编辑 4240 模型](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-model-4240)
 
 ![白绮在赤色森林使用破军的游戏实机画面](docs/assets/BaiQi_4240_1_Game.jpg)
 
