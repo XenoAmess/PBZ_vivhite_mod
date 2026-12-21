@@ -12,6 +12,8 @@ const slots = [
     { index: 30, id: "9dc4d93519838e", normal: "T_BaiQiNative_FaceRelief_neutral", mix: "T_BaiQiMix_9dc4d93519838e", specular: .19, normalStrength: .75, face: true },
 ];
 const shadowFill = .0012;
+// The appearance screen uses a hard side light. Keep the world lighting unchanged.
+const previewFill = .022;
 const replacements = new Map();
 let assets;
 let lastError;
@@ -62,7 +64,7 @@ function prepareAssets() {
     }) };
 }
 
-function apply(mesh) {
+function apply(mesh, isPreview) {
     let rows = replacements.get(mesh);
     if (!rows) {
         rows = new Map();
@@ -86,7 +88,8 @@ function apply(mesh) {
                     throw new Error(`Could not apply skin texture ${parameter.Name}`);
                 }
             }
-            for (const [parameter, value] of row.values) {
+            for (const [parameter, baseValue] of row.values) {
+                const value = isPreview && String(parameter.Name) === "Intensity" ? previewFill : baseValue;
                 dynamic.SetScalarParameterValueByInfo(parameter, value);
                 if (Math.abs(dynamic.K2_GetScalarParameterValueByInfo(parameter) - value) > .00001) {
                     throw new Error(`Could not apply skin scalar ${parameter.Name}`);
@@ -130,7 +133,7 @@ function update() {
     if (!assets) assets = prepareAssets();
     for (const mesh of meshes) {
         try {
-            apply(mesh);
+            apply(mesh, valid(preview) && mesh === preview.Mesh);
         } catch (failure) {
             restore(mesh, replacements.get(mesh));
             replacements.delete(mesh);

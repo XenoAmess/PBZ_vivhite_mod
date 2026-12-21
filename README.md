@@ -2,7 +2,11 @@
 
 《影之刃零》成年魂替换模型的制作工作区，以及可长期维护的人物 ROM（关节活动范围）测试与离线验收工具。
 
-**当前公开发行版为白绮 4240。** Windows Mod 和可编辑 3D 模型提供独立下载。4240 已通过离线动作、材质、几何与 Windows 容器校验，目标 Steam 构建的实机画面和帧时仍待验收。 [Windows Mod](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-mod-4240) [3D 模型](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-model-4240) [4240 交接](docs/BaiQi_4240_Handover.md)
+**白绮 4240.1 已整合伊芙战斗语音。** Windows 包修复了旧版进关崩溃和刘海、头饰贴图异常，已在 Steam 构建 26936481 复测。使用中文配音，选择白绮即可启用专属战斗语音。感谢 [limbic7 的原版语音 Mod](https://www.nexusmods.com/phantombladezero/mods/599)。
+
+[下载 Windows 整合包](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-mod-4240.1) · [安装与致谢](docs/BaiQi_4240_Eve.md) · [实机验收](docs/BaiQi_4240_Eve_QA.md) · [可编辑 4240 模型](https://github.com/XenoAmess/PBZ_vivhite_mod/releases/tag/baiqi-model-4240)
+
+![白绮在赤色森林使用破军的游戏实机画面](docs/assets/BaiQi_4240_1_Game.jpg)
 
 本阶段只处理用户提供的白绮（`Delta.zip`）Live2D 角色；另一份全身图属于独立角色，不混用。仓库保存用户提供的模型、烘焙包、完整 Blender 工程，以及复现所需的选定游戏骨架、网格与动作。密钥、登录凭据和其他机密信息排除。
 
